@@ -1,0 +1,12 @@
+{
+  "name": "hristiyana-creative-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Hristiyana Creative: personalised posters and photo prints.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && python3 -m http.server 4321 --directory dist"
+  },
+  "engines": { "node": ">=18" }
+}
