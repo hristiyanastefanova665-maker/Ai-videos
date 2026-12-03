@@ -16,7 +16,7 @@
     background:
       radial-gradient(120% 70% at 75% 10%, #fffaf2 0%, rgba(255,250,242,0) 60%),
       radial-gradient(90% 60% at 10% 100%, #efe3d0 0%, rgba(239,227,208,0) 70%),
-      linear-gradient(180deg,#f8f2e8 0%,#f3eadc 100%);
+      linear-gradient(180deg,#f8efe1 0%,#f1e3cd 100%);
     font-family:'PT Serif',serif;color:var(--ink)}
   svg.deco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 
@@ -48,10 +48,10 @@
 
   /* bottom-left card (instead of rings) */
   .card{position:absolute;left:70px;top:870px;width:380px;height:470px;z-index:2;
-    background:linear-gradient(160deg,#f2e9dc,#e6d8c4);transform:rotate(-6deg);
+    background:radial-gradient(120% 90% at 30% 20%,#a72a36 0%,#7d1520 55%,#560c15 100%);transform:rotate(-6deg);border:1px solid rgba(231,201,140,.35);outline:2px solid rgba(231,201,140,.55);outline-offset:-14px;
     box-shadow:0 14px 30px rgba(60,40,20,.25)}
   .card .txt{position:absolute;right:38px;bottom:40px;text-align:right;transform:rotate(0deg);
-    font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.3em;font-size:17px;line-height:1.6;color:#4a3a2e}
+    font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.3em;font-size:19px;line-height:1.6;color:#ecd29b}
   .card svg{position:absolute;left:60px;top:90px;width:240px;height:262px}
   .heart{display:inline-block;width:.8em;height:.75em;vertical-align:-.05em}
 </style>
@@ -66,7 +66,7 @@
     <svg viewBox="0 0 220 240">
       <defs>
         <radialGradient id="bRed" cx="35%" cy="30%" r="75%">
-          <stop offset="0" stop-color="#e0606a"/><stop offset=".45" stop-color="#a51f2c"/><stop offset="1" stop-color="#5c0c14"/>
+          <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#f1e6d3"/><stop offset="1" stop-color="#b9a07a"/>
         </radialGradient>
         <radialGradient id="bGold" cx="35%" cy="30%" r="75%">
           <stop offset="0" stop-color="#fff1c9"/><stop offset=".4" stop-color="#d6ad62"/><stop offset="1" stop-color="#7d5620"/>
@@ -74,13 +74,13 @@
         <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#8a6a35"/><stop offset=".5" stop-color="#f0d7a0"/><stop offset="1" stop-color="#8a6a35"/></linearGradient>
       </defs>
       <!-- ribbons -->
-      <path d="M60 0 C 62 30, 64 50, 66 78" stroke="#9e1f2a" stroke-width="2.2" fill="none"/>
-      <path d="M150 0 C 148 40, 146 80, 144 112" stroke="#b08546" stroke-width="2.2" fill="none"/>
+      <path d="M60 0 C 62 30, 64 50, 66 78" stroke="#e2c487" stroke-width="2.2" fill="none"/>
+      <path d="M150 0 C 148 40, 146 80, 144 112" stroke="#e2c487" stroke-width="2.2" fill="none"/>
       <!-- red bauble -->
       <rect x="57" y="76" width="18" height="12" rx="2" fill="url(#cap)"/>
       <circle cx="66" cy="132" r="46" fill="url(#bRed)"/>
-      <path d="M24 128 Q66 145 108 128" stroke="#e8c98d" stroke-width="2" fill="none" opacity=".8"/>
-      <path d="M22 140 Q66 157 110 140" stroke="#e8c98d" stroke-width="1.2" fill="none" opacity=".6"/>
+      <path d="M24 128 Q66 145 108 128" stroke="#c49a52" stroke-width="2" fill="none" opacity=".8"/>
+      <path d="M22 140 Q66 157 110 140" stroke="#c49a52" stroke-width="1.2" fill="none" opacity=".6"/>
       <ellipse cx="50" cy="110" rx="12" ry="7" fill="#fff" opacity=".35" transform="rotate(-30 50 110)"/>
       <!-- gold bauble with heart -->
       <rect x="135" y="110" width="18" height="12" rx="2" fill="url(#cap)"/>
@@ -124,8 +124,8 @@ const el=(p,tag,a)=>{const e=document.createElementNS(NS,tag);for(const k in a)e
 const back=document.getElementById('decoBack'), front=document.getElementById('decoFront');
 const defs=el(back,'defs',{});
 const g1=el(defs,'radialGradient',{id:'bok'});
-el(g1,'stop',{offset:'0','stop-color':'#ffd98a','stop-opacity':'.55'});
-el(g1,'stop',{offset:'.6','stop-color':'#f2c06a','stop-opacity':'.18'});
+el(g1,'stop',{offset:'0','stop-color':'#ffcf70','stop-opacity':'.8'});
+el(g1,'stop',{offset:'.6','stop-color':'#f0b552','stop-opacity':'.28'});
 el(g1,'stop',{offset:'1','stop-color':'#f2c06a','stop-opacity':'0'});
 const fb=el(defs,'filter',{id:'blur'}); el(fb,'feGaussianBlur',{stdDeviation:'2'});
 
@@ -215,6 +215,32 @@ function spray(p,x,y,len,ang,sc){
   stem(x,y,len*sc,ang,1.7*sc,3);
   return g;
 }
+function eucalyptus(p,x,y,len,ang,sc){
+  const g=el(p,'g',{});
+  const id='eu'+Math.floor(R()*1e9);
+  const lg=el(defs,'linearGradient',{id:id,x1:'0',y1:'0',x2:'1',y2:'1'});
+  el(lg,'stop',{offset:'0','stop-color':'#8fae98'});el(lg,'stop',{offset:'1','stop-color':'#4f705c'});
+  const bend=(R()-.5)*.7, L=len*sc;
+  const pt=t=>{const a=ang+bend*t;return [x+Math.cos(ang)*L*t+Math.cos(a+Math.PI/2)*bend*L*.15*t*t, y+Math.sin(ang)*L*t+Math.sin(a+Math.PI/2)*bend*L*.15*t*t]};
+  let d='M'+pt(0).join(' ');for(let i=1;i<=20;i++)d+=' L'+pt(i/20).join(' ');
+  el(g,'path',{d:d,fill:'none',stroke:'#6e5a3e','stroke-width':2*sc,'stroke-linecap':'round'});
+  const n=Math.floor(L/34);
+  for(let i=1;i<=n;i++){
+    const t=i/(n+.4), [px,py]=pt(t), r=(15-8*t)*sc*(0.9+R()*.2);
+    for(const side of[-1,1]){
+      const a=ang+bend*t+side*1.25, cx=px+Math.cos(a)*r*.95, cy=py+Math.sin(a)*r*.95;
+      el(g,'ellipse',{cx:cx,cy:cy,rx:r,ry:r*.82,fill:`url(#${id})`,transform:`rotate(${a*180/Math.PI} ${cx} ${cy})`,opacity:.95});
+      el(g,'line',{x1:px,y1:py,x2:cx+Math.cos(a)*r*.6,y2:cy+Math.sin(a)*r*.6,stroke:'#cfe0d2','stroke-width':.7,opacity:.6});
+    }
+  }
+  return g;
+}
+function berries(p,x,y,n,sc){
+  for(let i=0;i<n;i++){
+    const a=i/n*Math.PI*2+R(), d=(i?9:0)*sc, bx=x+Math.cos(a)*d, by=y+Math.sin(a)*d, r=(6.5+R()*2)*sc;
+    ball(p,bx,by,r,'#e0505c','#6a0c16');
+  }
+}
 // hanging ornament on a gold thread
 function hang(p,x,len,r,kind){
   el(p,'line',{x1:x,y1:-5,x2:x,y2:len,stroke:'#b08546','stroke-width':1.2});
@@ -224,17 +250,25 @@ function hang(p,x,len,r,kind){
   ball(p,x,len+r*1.15,r,c1,c2);
 }
 
-const tl=el(back,'g',{}); // top-left, peeking behind photo
-spray(tl,-15,-10,200,0.6,1); spray(tl,-25,95,160,0.12,.95);
+const tl=el(back,'g',{}); // top-left
+eucalyptus(tl,-20,30,260,0.35,1); eucalyptus(tl,30,-25,200,1.05,.9);
+spray(tl,-15,-10,190,0.6,1); spray(tl,-25,95,150,0.12,.9);
+berries(tl,205,72,5,1);
 
-const tr=el(back,'g',{}); // hanging ornaments, top-right corner
-hang(tr,1022,28,13,'star'); hang(tr,1052,88,17,'gold'); hang(tr,1084,40,13,'red'); hang(tr,1112,130,13,'star');
+const tr=el(back,'g',{}); // hanging ornaments, top-right
+hang(tr,1012,30,14,'star'); hang(tr,1046,95,20,'red'); hang(tr,1080,40,16,'gold'); hang(tr,1112,140,15,'red'); hang(tr,1124,20,11,'star');
 
-const bl=el(back,'g',{}); // bottom-left behind card
-spray(bl,-20,1540,230,-0.95,1.15); spray(bl,-30,1420,180,-0.3,1.05); spray(bl,150,1570,150,-1.45,1);
+const bl=el(back,'g',{}); // bottom-left
+eucalyptus(bl,-30,1560,300,-0.85,1.1); eucalyptus(bl,-40,1400,230,-0.2,1);
+spray(bl,-20,1540,230,-0.95,1.1); spray(bl,-30,1420,170,-0.3,1); spray(bl,150,1570,150,-1.45,1);
+const blf=el(front,'g',{});
+ball(blf,150,1470,26,'#e0505c','#6a0c16'); ball(blf,195,1500,18,'#fbe7b8','#8a6326'); berries(blf,90,1430,5,1);
 
 const br=el(back,'g',{}); // bottom-right
+eucalyptus(br,1170,1570,280,-2.35,1.1); eucalyptus(br,1180,1460,200,-2.9,1);
 spray(br,1170,1580,200,-2.3,1.1); spray(br,1175,1475,150,-2.85,1); spray(br,1010,1575,140,-1.75,1);
+const brf=el(front,'g',{});
+ball(brf,1010,1490,26,'#e0505c','#6a0c16'); ball(brf,1062,1462,19,'#fbe7b8','#8a6326'); berries(brf,960,1510,5,1);
 
 // gold sparkles & snowflakes
 for(let i=0;i<26;i++){
