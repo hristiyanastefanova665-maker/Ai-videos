@@ -40,14 +40,15 @@
   .lead{font-size:24px;line-height:1.42;margin:0 auto;width:510px}
 
   /* bottom text */
-  .body{position:absolute;left:446px;top:975px;width:672px;z-index:4;text-align:center}
+  .body{position:absolute;left:446px;top:990px;width:672px;z-index:4;text-align:center}
   .body p{font-size:26px;line-height:1.42;margin-bottom:12px}
   .body p.em{font-style:italic}
-  .closing{white-space:nowrap;font-family:'Great Vibes',cursive;font-size:64px;line-height:1;color:var(--red);margin-top:4px}
+  .finale{position:absolute;left:0;right:0;top:1318px;text-align:center;z-index:6}
+  .closing{white-space:nowrap;font-family:'Great Vibes',cursive;font-size:70px;line-height:1;color:var(--red);margin-top:0}
   .closing-small{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.32em;font-size:19px;color:#5b4a3c;margin-top:10px}
 
   /* bottom-left card (instead of rings) */
-  .card{position:absolute;left:34px;top:822px;width:345px;height:470px;z-index:2;
+  .card{position:absolute;left:34px;top:822px;width:345px;height:440px;z-index:2;
     background:radial-gradient(120% 90% at 30% 20%,#a72a36 0%,#7d1520 55%,#560c15 100%);transform:rotate(-6deg);border:1px solid rgba(231,201,140,.35);outline:2px solid rgba(231,201,140,.55);outline-offset:-14px;
     box-shadow:0 14px 30px rgba(60,40,20,.25)}
   .card .txt{position:absolute;right:38px;bottom:40px;text-align:right;transform:rotate(0deg);
@@ -107,7 +108,10 @@
   <div class="body">
     <p>Пожелавам ни да бъдем винаги заедно, да се обичаме още по-силно, да преодоляваме всяка трудност ръка за ръка и никога да не губим топлината в сърцата си.</p>
     <p class="em">Обичам те повече, отколкото думите могат да опишат! Нека всяка следваща Коледа ни намира заедно, здрави, щастливи и влюбени!</p>
-    <div class="divider" style="margin:10px auto 6px"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#9e1f2a"/></svg><i></i></div>
+  </div>
+
+  <div class="finale">
+    <div class="divider" style="margin:0 auto 8px"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#9e1f2a"/></svg><i></i></div>
     <div class="closing">Ти си моят най-ценен подарък!</div>
     <div class="closing-small">ОБИЧАМ ТЕ · КОЛЕДА 2026</div>
   </div>
@@ -274,7 +278,8 @@ ball(brf,1010,1490,26,'#e0505c','#6a0c16'); ball(brf,1062,1462,19,'#fbe7b8','#8a
 for(let i=0;i<26;i++){
   const x=R()*1134,y=R()*1512;
   if(x>30&&x<580&&y>100&&y<820) continue; // skip photo area
-  if(x>420&&x<1120&&y>990&&y<1460) continue; // skip body text
+  if(x>220&&x<920&&y>990&&y<1470) continue;
+  if(x>420&&x<1125&&y>960&&y<1240) continue; // skip body text
   if(x>580&&x<1110&&y>130&&y<990) continue; // skip title
   star(front,x,y,3+R()*5,'#c9a25e',.5+R()*.4);
 }
