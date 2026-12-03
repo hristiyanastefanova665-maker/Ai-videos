@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<title>Коледен постер</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Cormorant+Garamond:wght@500;600&display=block&subset=cyrillic" rel="stylesheet">
+<style>
+  @page { size: 30cm 40cm; margin: 0; }
+  :root{
+    --ink:#2b211b; --gold:#b08546; --gold2:#d6b071; --red:#9e1f2a; --cream:#f7f1e7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:30cm;height:40cm;background:var(--cream)}
+  .poster{position:relative;width:30cm;height:40cm;overflow:hidden;
+    background:
+      radial-gradient(120% 70% at 75% 10%, #fffaf2 0%, rgba(255,250,242,0) 60%),
+      radial-gradient(90% 60% at 10% 100%, #efe3d0 0%, rgba(239,227,208,0) 70%),
+      linear-gradient(180deg,#f8f2e8 0%,#f3eadc 100%);
+    font-family:'PT Serif',serif;color:var(--ink)}
+  svg.deco{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+  /* photo card */
+  .photo{position:absolute;left:44px;top:118px;width:610px;height:790px;
+    background:#fff;padding:14px;transform:rotate(-2.2deg);
+    box-shadow:0 18px 40px rgba(60,40,20,.28),0 3px 8px rgba(60,40,20,.18);z-index:3}
+  .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+
+  /* right column */
+  .col{position:absolute;left:676px;top:52px;width:420px;text-align:center;z-index:4}
+  .kicker{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.32em;font-size:17px;line-height:1.55;color:#5b4a3c}
+  .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px auto}
+  .divider i{display:block;width:70px;height:1px;background:#8a7461}
+  .divider svg{width:14px;height:13px}
+  .script{font-family:'Great Vibes',cursive;font-size:42px;color:var(--red);line-height:1.05;margin-top:4px}
+  .t1{font-family:'Playfair Display',serif;font-weight:700;font-size:62px;letter-spacing:.02em;line-height:1;margin-top:14px}
+  .t2{font-family:'Playfair Display',serif;font-weight:700;font-size:100px;line-height:.95;letter-spacing:-.01em;
+    background:linear-gradient(180deg,#d4ad6c 0%,#b5884a 45%,#8f6630 100%);-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:4px}
+  .t3{font-family:'Playfair Display',serif;font-weight:700;font-size:50px;letter-spacing:.02em;line-height:1.05;margin-top:6px}
+  .lead{font-size:18px;line-height:1.5;margin:0 auto;width:390px}
+
+  /* bottom text */
+  .body{position:absolute;left:466px;top:1036px;width:634px;z-index:4;text-align:center}
+  .body p{font-size:20px;line-height:1.58;margin-bottom:18px}
+  .body p.em{font-style:italic}
+  .closing{white-space:nowrap;font-family:'Great Vibes',cursive;font-size:57px;line-height:1;color:var(--red);margin-top:6px}
+  .closing-small{font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.32em;font-size:17px;color:#5b4a3c;margin-top:12px}
+
+  /* bottom-left card (instead of rings) */
+  .card{position:absolute;left:70px;top:870px;width:380px;height:470px;z-index:2;
+    background:linear-gradient(160deg,#f2e9dc,#e6d8c4);transform:rotate(-6deg);
+    box-shadow:0 14px 30px rgba(60,40,20,.25)}
+  .card .txt{position:absolute;right:38px;bottom:40px;text-align:right;transform:rotate(0deg);
+    font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.3em;font-size:17px;line-height:1.6;color:#4a3a2e}
+  .card svg{position:absolute;left:60px;top:90px;width:240px;height:262px}
+  .heart{display:inline-block;width:.8em;height:.75em;vertical-align:-.05em}
+</style>
+</head>
+<body>
+<div class="poster" id="poster">
+  <svg class="deco" id="decoBack" viewBox="0 0 1134 1512" preserveAspectRatio="none"></svg>
+
+  <div class="photo"><img src="photo.jpg" alt=""></div>
+
+  <div class="card">
+    <svg viewBox="0 0 220 240">
+      <defs>
+        <radialGradient id="bRed" cx="35%" cy="30%" r="75%">
+          <stop offset="0" stop-color="#e0606a"/><stop offset=".45" stop-color="#a51f2c"/><stop offset="1" stop-color="#5c0c14"/>
+        </radialGradient>
+        <radialGradient id="bGold" cx="35%" cy="30%" r="75%">
+          <stop offset="0" stop-color="#fff1c9"/><stop offset=".4" stop-color="#d6ad62"/><stop offset="1" stop-color="#7d5620"/>
+        </radialGradient>
+        <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#8a6a35"/><stop offset=".5" stop-color="#f0d7a0"/><stop offset="1" stop-color="#8a6a35"/></linearGradient>
+      </defs>
+      <!-- ribbons -->
+      <path d="M60 0 C 62 30, 64 50, 66 78" stroke="#9e1f2a" stroke-width="2.2" fill="none"/>
+      <path d="M150 0 C 148 40, 146 80, 144 112" stroke="#b08546" stroke-width="2.2" fill="none"/>
+      <!-- red bauble -->
+      <rect x="57" y="76" width="18" height="12" rx="2" fill="url(#cap)"/>
+      <circle cx="66" cy="132" r="46" fill="url(#bRed)"/>
+      <path d="M24 128 Q66 145 108 128" stroke="#e8c98d" stroke-width="2" fill="none" opacity=".8"/>
+      <path d="M22 140 Q66 157 110 140" stroke="#e8c98d" stroke-width="1.2" fill="none" opacity=".6"/>
+      <ellipse cx="50" cy="110" rx="12" ry="7" fill="#fff" opacity=".35" transform="rotate(-30 50 110)"/>
+      <!-- gold bauble with heart -->
+      <rect x="135" y="110" width="18" height="12" rx="2" fill="url(#cap)"/>
+      <circle cx="144" cy="164" r="44" fill="url(#bGold)"/>
+      <path d="M144 184 C 120 168, 124 148, 136 148 C 141 148, 144 152, 144 155 C 144 152, 147 148, 152 148 C 164 148, 168 168, 144 184 Z" fill="#9e1f2a"/>
+      <ellipse cx="128" cy="144" rx="11" ry="6" fill="#fff" opacity=".45" transform="rotate(-30 128 144)"/>
+    </svg>
+    <div class="txt">ЗАЕДНО<br>ДНЕС, УТРЕ<br>И ВИНАГИ</div>
+  </div>
+
+  <div class="col">
+    <div class="kicker">ТИ И АЗ<br>РЪКА ЗА РЪКА</div>
+    <div class="divider"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#9e1f2a"/></svg><i></i></div>
+    <div class="script">Мое любимо момче,<br>моя любов!</div>
+    <div class="t1">ВЕСЕЛА</div>
+    <div class="t2">КОЛЕДА</div>
+    <div class="t3">ЛЮБОВ МОЯ!</div>
+    <div class="divider"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#b08546"/></svg><i></i></div>
+    <p class="lead">Пожелавам ти преди всичко здраве, защото то е най-голямото богатство, сила, за да сбъдваш мечтите си, и безброй поводи да се усмихваш. Нека всеки твой ден бъде изпълнен с щастие, късмет и успехи!</p>
+    <div class="divider"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#b08546"/></svg><i></i></div>
+    <p class="lead">Искам да знаеш, че най-големият подарък за мен не е под елхата, а е до мен – това си ти. Благодаря ти, че си моята опора, моето спокойствие, моята любов и човекът, с когото искам да споделям всеки миг от живота си.</p>
+  </div>
+
+  <div class="body">
+    <p>Пожелавам ни да бъдем винаги заедно, да се обичаме още по-силно, да преодоляваме всяка трудност ръка за ръка и никога да не губим топлината в сърцата си.</p>
+    <p class="em">Обичам те повече, отколкото думите могат да опишат! Нека всяка следваща Коледа ни намира заедно, здрави, щастливи и влюбени!</p>
+    <div class="divider" style="margin:10px auto 6px"><i></i><svg viewBox="0 0 14 13"><path d="M7 13 C1 8.5 0 6 0 3.8 0 1.6 1.7 0 3.7 0 5.2 0 6.4 .9 7 2.1 7.6 .9 8.8 0 10.3 0 12.3 0 14 1.6 14 3.8 14 6 13 8.5 7 13Z" fill="#9e1f2a"/></svg><i></i></div>
+    <div class="closing">Ти си моят най-ценен подарък!</div>
+    <div class="closing-small">ОБИЧАМ ТЕ · КОЛЕДА 2026</div>
+  </div>
+
+  <svg class="deco" id="decoFront" viewBox="0 0 1134 1512" preserveAspectRatio="none" style="z-index:5"></svg>
+</div>
+
+<script>
+// deterministic random
+let s=7; const R=()=>{s=(s*16807)%2147483647;return (s-1)/2147483646};
+const NS='http://www.w3.org/2000/svg';
+const el=(p,tag,a)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+
+const back=document.getElementById('decoBack'), front=document.getElementById('decoFront');
+const defs=el(back,'defs',{});
+const g1=el(defs,'radialGradient',{id:'bok'});
+el(g1,'stop',{offset:'0','stop-color':'#ffd98a','stop-opacity':'.55'});
+el(g1,'stop',{offset:'.6','stop-color':'#f2c06a','stop-opacity':'.18'});
+el(g1,'stop',{offset:'1','stop-color':'#f2c06a','stop-opacity':'0'});
+const fb=el(defs,'filter',{id:'blur'}); el(fb,'feGaussianBlur',{stdDeviation:'2'});
+
+// bokeh lights (top area + around right column)
+for(let i=0;i<34;i++){
+  const x=R()*1134, y=R()*520, r=10+R()*34;
+  el(back,'circle',{cx:x,cy:y,r:r,fill:'url(#bok)'});
+}
+for(let i=0;i<14;i++){
+  el(back,'circle',{cx:650+R()*480,cy:1150+R()*360,r:8+R()*26,fill:'url(#bok)'});
+}
+
+// fir branch generator
+function branch(p,x,y,len,ang,scale,dark){
+  const g=el(p,'g',{});
+  const cols=dark?['#1f3a2a','#2c4d36','#365c41','#45704f']:['#2f5a3d','#3d6d4a','#4d7f58','#5f9168'];
+  const steps=Math.floor(len/4);
+  // stem
+  const ex=x+Math.cos(ang)*len, ey=y+Math.sin(ang)*len;
+  el(g,'line',{x1:x,y1:y,x2:ex,y2:ey,stroke:'#5a3d26','stroke-width':3*scale,'stroke-linecap':'round'});
+  for(let i=0;i<steps;i++){
+    const t=i/steps, px=x+Math.cos(ang)*len*t, py=y+Math.sin(ang)*len*t;
+    const nl=(16+22*Math.sin(Math.PI*Math.min(1,t*1.15)))*scale*(0.85+R()*0.3);
+    for(const side of [-1,1]){
+      const a=ang+side*(0.75+R()*0.35);
+      el(g,'line',{x1:px,y1:py,x2:px+Math.cos(a)*nl,y2:py+Math.sin(a)*nl,
+        stroke:cols[Math.floor(R()*cols.length)],'stroke-width':(1.6+R()*1.2)*scale,'stroke-linecap':'round'});
+    }
+  }
+  return g;
+}
+function berries(p,x,y,n,sc){
+  for(let i=0;i<n;i++){
+    const bx=x+(R()-.5)*26*sc, by=y+(R()-.5)*22*sc, r=(6+R()*3)*sc;
+    el(p,'circle',{cx:bx,cy:by,r:r,fill:'#9e1f2a'});
+    el(p,'circle',{cx:bx-r*.35,cy:by-r*.35,r:r*.3,fill:'#fff',opacity:.55});
+  }
+}
+function ball(p,x,y,r,c1,c2){
+  const id='g'+Math.floor(R()*1e9);
+  const g=el(defs,'radialGradient',{id:id,cx:'35%',cy:'30%',r:'75%'});
+  el(g,'stop',{offset:'0','stop-color':c1});el(g,'stop',{offset:'1','stop-color':c2});
+  el(p,'circle',{cx:x,cy:y,r:r,fill:`url(#${id})`});
+  el(p,'ellipse',{cx:x-r*.35,cy:y-r*.4,rx:r*.28,ry:r*.15,fill:'#fff',opacity:.5,transform:`rotate(-30 ${x-r*.35} ${y-r*.4})`});
+}
+function star(p,x,y,r,fill,op){
+  let d='';
+  for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5, rr=i%2?r*.42:r;d+=(i?'L':'M')+(x+Math.cos(a)*rr)+' '+(y+Math.sin(a)*rr)}
+  el(p,'path',{d:d+'Z',fill:fill,opacity:op});
+}
+function snowflake(p,x,y,r,op){
+  const g=el(p,'g',{stroke:'#c9a56a','stroke-width':1.4,opacity:op,'stroke-linecap':'round'});
+  for(let i=0;i<6;i++){const a=i*Math.PI/3,ex=x+Math.cos(a)*r,ey=y+Math.sin(a)*r;
+    el(g,'line',{x1:x,y1:y,x2:ex,y2:ey});
+    const mx=x+Math.cos(a)*r*.6,my=y+Math.sin(a)*r*.6;
+    for(const s of[-1,1]){const b=a+s*.6;el(g,'line',{x1:mx,y1:my,x2:mx+Math.cos(b)*r*.3,y2:my+Math.sin(b)*r*.3})}
+  }
+}
+
+// top-left corner branches (behind photo, peeking out)
+const tl=el(back,'g',{opacity:.95});
+branch(tl,-20,40,300,0.15,1.0,true);
+branch(tl,10,-20,260,0.85,0.9,false);
+branch(tl,-30,200,220,-0.25,0.85,false);
+berries(tl,215,92,4,1);
+
+// top-right sprig near kicker
+const tr=el(back,'g',{opacity:.9});
+branch(tr,1160,-10,210,2.45,0.8,false);
+branch(tr,1150,90,170,2.95,0.75,true);
+berries(tr,1010,105,3,.9);
+
+// bottom-right branches + ornaments (front layer, behind nothing important)
+const br=el(back,'g',{});
+branch(br,1170,1540,300,-2.5,1.05,true);
+branch(br,1180,1440,215,-2.85,0.9,false);
+branch(br,1090,1570,190,-1.95,0.85,false);
+berries(br,985,1440,5,1.1);
+ball(br,1060,1400,28,'#e0606a','#5c0c14');
+ball(br,1100,1335,20,'#fff1c9','#7d5620');
+ball(br,960,1478,17,'#fff1c9','#7d5620');
+
+// bottom-left under card
+const bl=el(back,'g',{});
+branch(bl,-30,1530,300,-0.7,1.05,true);
+branch(bl,-40,1380,240,-0.15,0.9,false);
+berries(bl,190,1395,4,1);
+
+// gold sparkles & snowflakes
+for(let i=0;i<26;i++){
+  const x=R()*1134,y=R()*1512;
+  if(x>40&&x<660&&y>100&&y<920) continue; // skip photo area
+  if(x>450&&x<1110&&y>1020&&y<1440) continue; // skip body text
+  if(x>680&&x<1100&&y>130&&y<960) continue; // skip title
+  star(front,x,y,3+R()*5,'#c9a25e',.5+R()*.4);
+}
+[[690,30,14],[1105,560,12],[1110,900,13],[520,1470,11],[30,850,12],[700,1430,10]].forEach(([x,y,r])=>snowflake(back,x,y,r,.55));
+
+// tiny white "snow" dots (like gypsophila)
+for(let i=0;i<120;i++){
+  const x=R()*1134,y=R()*1512;
+  el(back,'circle',{cx:x,cy:y,r:1+R()*2.2,fill:'#fff',opacity:.6+R()*.4});
+}
+document.fonts.ready.then(()=>document.body.dataset.ready='1');
+</script>
+</body>
+</html>
