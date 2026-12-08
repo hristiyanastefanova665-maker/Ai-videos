@@ -2,9 +2,10 @@
 <html lang="bg"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
 <style>
+/* A4 portrait: 1240x1754 css px -> rendered at 2x = 2480x3508 px = A4 at 300 dpi */
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1200px;height:1700px;overflow:hidden;background:#fbf1ea}
-.poster{position:relative;width:1200px;height:1700px;overflow:hidden;
+body{width:1240px;height:1754px;overflow:hidden;background:#fbf1ea}
+.poster{position:relative;width:1240px;height:1754px;overflow:hidden;
  background:
   radial-gradient(ellipse at 15% 10%, rgba(240,190,190,.55), transparent 45%),
   radial-gradient(ellipse at 85% 95%, rgba(240,200,170,.55), transparent 45%),
@@ -15,31 +16,31 @@ body{width:1200px;height:1700px;overflow:hidden;background:#fbf1ea}
 #deco{position:absolute;inset:0;pointer-events:none}
 .gold{background:linear-gradient(180deg,#e9c46a 0%,#c4902f 45%,#9a6a1c 75%,#d8ac52 100%);
  -webkit-background-clip:text;background-clip:text;color:transparent}
-.top{position:absolute;top:150px;width:100%;text-align:center}
-.top .script{font-family:'Marck Script',cursive;font-size:105px;line-height:1}
-.top .big{font-family:'Playfair Display',serif;font-weight:900;font-size:104px;letter-spacing:7px;line-height:1.15;
+.top{position:absolute;top:140px;width:100%;text-align:center}
+.top .script{font-family:'Marck Script',cursive;font-size:92px;line-height:1}
+.top .big{font-family:'Playfair Display',serif;font-weight:900;font-size:98px;letter-spacing:7px;line-height:1.15;
  filter:drop-shadow(0 3px 6px rgba(150,100,40,.25))}
 .photo{position:absolute;background:#fffdf8;padding:12px;border-radius:4px;
- box-shadow:0 14px 30px rgba(120,70,40,.25),0 0 0 2px #d4ab5e}
+ box-shadow:0 12px 26px rgba(120,70,40,.25),0 0 0 2px #d4ab5e}
 .photo img{display:block;width:100%;height:100%;object-fit:cover}
-/* 3:4 frames = same ratio as the original photos, so nothing is cropped */
-.p1{left:58px;top:465px;width:324px;height:432px;transform:rotate(-3deg)}
-.p3{left:405px;top:430px;width:390px;height:520px;z-index:2}
-.p2{right:58px;top:465px;width:324px;height:432px;transform:rotate(3deg)}
-.wish{position:absolute;top:1000px;left:225px;right:225px;text-align:center;
- font-style:italic;font-weight:600;font-size:56px;line-height:1.28;color:#6b3f33}
-.love{position:absolute;top:1390px;width:100%;text-align:center;
- font-family:'Marck Script',cursive;font-size:140px;line-height:1;filter:drop-shadow(0 3px 8px rgba(180,120,50,.25))}
+/* inner image areas are exactly 3:4 like the original photos, so nothing is cropped */
+.p3{left:74px;top:385px;width:714px;height:944px}
+.p1{left:812px;top:385px;width:354px;height:464px}
+.p2{left:812px;top:865px;width:354px;height:464px}
+.wish{position:absolute;top:1360px;left:205px;right:205px;text-align:center;
+ font-style:italic;font-weight:600;font-size:50px;line-height:1.22;color:#6b3f33}
+.love{position:absolute;top:1555px;width:100%;text-align:center;
+ font-family:'Marck Script',cursive;font-size:120px;line-height:1;filter:drop-shadow(0 3px 8px rgba(180,120,50,.25))}
 </style></head>
 <body><div class="poster">
  <div class="frame"></div><div class="frame2"></div>
- <svg id="deco" width="1200" height="1700" viewBox="0 0 1200 1700"></svg>
+ <svg id="deco" width="1240" height="1754" viewBox="0 0 1240 1754"></svg>
  <div class="top">
   <div class="script gold">Честит</div>
   <div class="big gold">РОЖДЕН ДЕН!</div>
  </div>
- <div class="photo p1"><img src="p1.jpg"></div>
  <div class="photo p3"><img src="p3.jpg"></div>
+ <div class="photo p1"><img src="p1.jpg"></div>
  <div class="photo p2"><img src="p2.jpg"></div>
  <div class="wish">Бъди здрава, щастлива и винаги усмихната! Нека всеки ден ти носи радост и любов!</div>
  <div class="love"><span class="gold">Обичаме те!</span></div>
@@ -59,31 +60,29 @@ function bunting(x1,x2,y,sag){
   const yy=(1-t)*(1-t)*y+2*(1-t)*t*(y+sag*2)+t*t*y;
   add('path',{d:`M${x-24} ${yy} L${x+24} ${yy} L${x} ${yy+50} Z`,fill:`url(#b${i%5})`,stroke:'#c9a35a','stroke-width':1.5});}
 }
-bunting(40,1160,52,40);
+bunting(40,1200,52,36);
 
 function balloon(x,y,s,ci,sx,sy){
  add('path',{d:`M${x} ${y+60*s} C ${x-12} ${y+120*s}, ${x+14} ${y+170*s}, ${sx} ${sy}`,stroke:'#b98a3c','stroke-width':2,fill:'none'});
  add('ellipse',{cx:x,cy:y,rx:46*s,ry:58*s,fill:`url(#b${ci})`});
  add('path',{d:`M${x-8*s} ${y+66*s} L${x+8*s} ${y+66*s} L${x} ${y+56*s} Z`,fill:colors[ci][1]});
 }
-balloon(100,1330,1.0,3,145,1620);balloon(168,1270,.95,1,145,1620);balloon(135,1405,.85,2,145,1620);
-balloon(1100,1330,1.0,0,1055,1620);balloon(1032,1270,.95,4,1055,1620);balloon(1065,1405,.85,2,1055,1620);
-add('path',{d:'M135 1620 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});add('path',{d:'M1045 1620 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});
+balloon(98,1490,.95,3,140,1690);balloon(165,1435,.9,1,140,1690);balloon(130,1560,.8,2,140,1690);
+balloon(1142,1490,.95,0,1100,1690);balloon(1075,1435,.9,4,1100,1690);balloon(1110,1560,.8,2,1100,1690);
+add('path',{d:'M130 1690 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});add('path',{d:'M1090 1690 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});
 
 function heart(x,y,s,c,rot=0){add('path',{d:'M0 6 C0 -4 14 -4 14 6 C14 -4 28 -4 28 6 C28 16 14 24 14 30 C14 24 0 16 0 6Z',
  fill:c,transform:`translate(${x},${y}) rotate(${rot}) scale(${s})`});}
 function star(x,y,s,c){const pts=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?s*.45:s;pts.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1))}
  add('polygon',{points:pts.join(' '),fill:c});}
 
-heart(140,175,1.6,'#e08a98',-15);heart(1015,180,1.6,'#e08a98',15);
-star(300,190,16,'#d4a64e');star(905,190,16,'#d4a64e');star(120,330,10,'#e8c77d');star(1080,330,10,'#e8c77d');
-star(600,1590,14,'#d4a64e');star(540,1600,8,'#e8c77d');star(660,1600,8,'#e8c77d');
-add('path',{d:'M430 1345 L560 1345 M640 1345 L770 1345',stroke:'#c9a35a','stroke-width':2});
-heart(586,1331,1,'#d9707f');
+heart(150,165,1.6,'#e08a98',-15);heart(1045,170,1.6,'#e08a98',15);
+star(330,180,15,'#d4a64e');star(910,180,15,'#d4a64e');star(115,300,10,'#e8c77d');star(1125,300,10,'#e8c77d');
+star(620,1705,13,'#d4a64e');star(565,1712,7,'#e8c77d');star(675,1712,7,'#e8c77d');
 
 const conf=['#e08a98','#d4a64e','#f3c9a8','#c25369','#e8c77d'];
-for(let i=0;i<120;i++){const x=55+r()*1090,y=110+r()*1540;
- if(y>410&&y<970)continue; if(y>130&&y<420&&x>200&&x<1000)continue; if(y>980&&y<1560&&x>200&&x<1000)continue; if(y>1180&&(x<230||x>970))continue;
+for(let i=0;i<110;i++){const x=55+r()*1130,y=110+r()*1600;
+ if(y>370&&y<1345)continue; if(y>125&&y<370&&x>200&&x<1040)continue; if(y>1345&&y<1690&&x>190&&x<1050)continue; if(y>1360&&(x<230||x>1010))continue;
  const c=conf[i%5],k=r();
  if(k<.4)add('rect',{x,y,width:6+r()*6,height:12+r()*8,fill:c,transform:`rotate(${r()*180} ${x} ${y})`,opacity:.85});
  else if(k<.75)add('circle',{cx:x,cy:y,r:2+r()*4,fill:c,opacity:.8});
