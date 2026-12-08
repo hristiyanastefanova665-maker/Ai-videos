@@ -1,2 +1,5 @@
 node_modules/
 out/stills/
+**/out/stills/
+**/out/soundtrack_raw.wav
+christmas-ad/assets/voiceover.wav
