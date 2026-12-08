@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="bg"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+<style>
+/* 10x15 cm portrait: 591x886 css px, rendered at 2x = 1182x1772 px (300 dpi) */
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:591px;height:886px;overflow:hidden;background:#fff}
+.card{position:relative;width:591px;height:886px;overflow:hidden;background:#fff;font-family:'Cormorant Garamond',serif;color:#6b3f33}
+.frame{position:absolute;inset:14px;border:2px solid #c9a35a;border-radius:4px}
+.frame2{position:absolute;inset:21px;border:1px solid rgba(201,163,90,.45);border-radius:3px}
+#deco{position:absolute;inset:0}
+.teal{background:linear-gradient(180deg,#e9c46a 0%,#c4902f 45%,#9a6a1c 75%,#d8ac52 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.coral{background:linear-gradient(180deg,#e9c46a 0%,#c4902f 45%,#9a6a1c 75%,#d8ac52 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.top{position:absolute;top:112px;width:100%;text-align:center}
+.top .script{font-family:'Marck Script',cursive;font-size:70px;line-height:1.05}
+.top .big{font-family:'Playfair Display',serif;font-weight:900;font-size:52px;letter-spacing:3px;line-height:1.2;filter:drop-shadow(0 2px 4px rgba(150,100,40,.25))}
+.wish{position:absolute;top:322px;left:48px;right:48px;text-align:center;font-style:italic;font-weight:600;font-size:34px;line-height:1.3}
+.love{position:absolute;top:530px;width:100%;text-align:center;font-family:'Marck Script',cursive;font-size:80px;line-height:1;filter:drop-shadow(0 2px 5px rgba(180,120,50,.25))}
+</style></head>
+<body><div class="card">
+ <div class="frame"></div><div class="frame2"></div>
+ <svg id="deco" width="591" height="886" viewBox="0 0 591 886"></svg>
+ <div class="top">
+  <div class="script coral">Честит</div>
+  <div class="big teal">РОЖДЕН ДЕН!</div>
+ </div>
+ <div class="wish">Бъди здрава, щастлива и винаги усмихната! Нека всеки ден ти носи радост и любов!</div>
+ <div class="love"><span class="coral">Обичаме те!</span></div>
+</div>
+<script>
+const svg=document.getElementById('deco'),NS='http://www.w3.org/2000/svg';
+const add=(tag,attrs,parent=svg)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e};
+let seed=5;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
+const defs=add('defs',{});
+const colors=[['#f6c1c7','#d9707f'],['#fbe3a6','#d4a243'],['#fff6ee','#d9c2ad'],['#f3a6b4','#c25369'],['#e8cfa0','#b98a3c']];
+colors.forEach((c,i)=>{const g=add('radialGradient',{id:'b'+i,cx:'35%',cy:'30%',r:'75%'},defs);
+ add('stop',{offset:'0%','stop-color':'#ffffff'},g);add('stop',{offset:'25%','stop-color':c[0]},g);add('stop',{offset:'100%','stop-color':c[1]},g);});
+
+// bunting
+(function(x1,x2,y,sag,n){
+ add('path',{d:`M${x1} ${y} Q ${(x1+x2)/2} ${y+sag*2} ${x2} ${y}`,stroke:'#c9a35a','stroke-width':2,fill:'none'});
+ for(let i=0;i<n;i++){const t=(i+.5)/n;const x=(1-t)*(1-t)*x1+2*(1-t)*t*(x1+x2)/2+t*t*x2;const yy=(1-t)*(1-t)*y+2*(1-t)*t*(y+sag*2)+t*t*y;
+  add('path',{d:`M${x-15} ${yy} L${x+15} ${yy} L${x} ${yy+32} Z`,fill:`url(#b${[0,1,3,2,4][i%5]})`,stroke:'#c9a35a','stroke-width':1});}
+})(20,571,28,22,9);
+
+function balloon(x,y,s,ci,sx,sy){
+ add('path',{d:`M${x} ${y+60*s} C ${x-12*s} ${y+120*s}, ${x+14*s} ${y+170*s}, ${sx} ${sy}`,stroke:'#c9a35a','stroke-width':1.5,fill:'none'});
+ add('ellipse',{cx:x,cy:y,rx:46*s,ry:58*s,fill:`url(#b${ci})`});
+ add('path',{d:`M${x-8*s} ${y+66*s} L${x+8*s} ${y+66*s} L${x} ${y+56*s} Z`,fill:colors[ci][1]});
+}
+balloon(70,705,.62,3,95,850);balloon(118,668,.58,1,95,850);balloon(98,760,.52,2,95,850);
+balloon(521,705,.62,0,496,850);balloon(473,668,.58,4,496,850);balloon(493,760,.52,2,496,850);
+add('path',{d:'M88 850 l7 -5 l7 5 l-7 4z',fill:'#c9a35a'});add('path',{d:'M489 850 l7 -5 l7 5 l-7 4z',fill:'#c9a35a'});
+
+// cake
+(function(cx,base){
+ const g=add('g',{});
+ add('ellipse',{cx,cy:base+4,rx:92,ry:9,fill:'#f1e6dc'},g);
+ add('rect',{x:cx-78,y:base-44,width:156,height:44,rx:8,fill:'#c9a35a'},g);
+ add('path',{d:`M${cx-78} ${base-36} q13 14 26 0 q13 14 26 0 q13 14 26 0 q13 14 26 0 q13 14 26 0 q13 14 26 0 v-8 h-156z`,fill:'#ffffff',opacity:.9},g);
+ add('rect',{x:cx-58,y:base-82,width:116,height:40,rx:8,fill:'#f3a6b4'},g);
+ add('path',{d:`M${cx-58} ${base-74} q10 12 19 0 q10 12 19 0 q10 12 19 0 q10 12 20 0 q10 12 19 0 q10 12 20 0 v-8 h-116z`,fill:'#ffffff',opacity:.9},g);
+ for(let i=-1;i<=1;i++){const x=cx+i*30;
+  add('rect',{x:x-4,y:base-112,width:8,height:30,rx:2,fill:['#fff6ee','#fbe3a6','#f6c1c7'][i+1],stroke:'#e0a33a','stroke-width':.8},g);
+  add('path',{d:`M${x} ${base-128} q7 9 0 14 q-7 -5 0 -14z`,fill:'#d4a64e'},g);
+  add('circle',{cx:x,cy:base-118,r:2.5,fill:'#fff3c4'},g);}
+ for(const [dx,dy,c] of [[-50,-22,'#fff6ee'],[-20,-18,'#f6c1c7'],[15,-24,'#f6c1c7'],[48,-19,'#fff6ee'],[-30,-62,'#fbe3a6'],[5,-58,'#fff6ee'],[34,-63,'#fbe3a6']])
+  add('circle',{cx:cx+dx,cy:base+dy,r:3.5,fill:c},g);
+})(295.5,830);
+
+function heart(x,y,s,c,rot=0){add('path',{d:'M0 6 C0 -4 14 -4 14 6 C14 -4 28 -4 28 6 C28 16 14 24 14 30 C14 24 0 16 0 6Z',fill:c,transform:`translate(${x},${y}) rotate(${rot}) scale(${s})`});}
+function star(x,y,s,c){const pts=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?s*.45:s;pts.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1))}add('polygon',{points:pts.join(' '),fill:c});}
+
+heart(52,118,1.05,'#e08a98',-15);heart(510,122,1.05,'#e08a98',15);
+star(160,128,9,'#c9a35a');star(432,128,9,'#c9a35a');star(55,200,6,'#d4a64e');star(536,200,6,'#d4a64e');
+// divider between title and wish
+add('path',{d:'M195 292 L280 292 M312 292 L397 292',stroke:'#c9a35a','stroke-width':1.5});heart(286,282,.68,'#e08a98');
+// divider under love
+star(295.5,640,8,'#d4a64e');star(265,643,5,'#c9a35a');star(326,643,5,'#c9a35a');
+
+const conf=['#e08a98','#c9a35a','#d4a64e','#c25369','#f6c1c7'];
+for(let i=0;i<90;i++){const x=28+r()*535,y=70+r()*790;
+ if(y>100&&y<300&&x>90&&x<500)continue; if(y>300&&y<660)continue; if(y>600&&(x<160||x>430))continue; if(y>680&&x>190&&x<400)continue;
+ const c=conf[i%5],k=r();
+ if(k<.4)add('rect',{x,y,width:3+r()*4,height:7+r()*5,fill:c,transform:`rotate(${r()*180} ${x} ${y})`,opacity:.85});
+ else if(k<.75)add('circle',{cx:x,cy:y,r:1.5+r()*2.5,fill:c,opacity:.8});
+ else star(x,y,3+r()*4,c);}
+</script>
+</body></html>
