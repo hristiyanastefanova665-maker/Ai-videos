@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="bg"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:1200px;height:1700px;overflow:hidden;background:#fbf1ea}
-.poster{position:relative;width:1200px;height:1700px;
+.poster{position:relative;width:1200px;height:1700px;overflow:hidden;
  background:
   radial-gradient(ellipse at 15% 10%, rgba(240,190,190,.55), transparent 45%),
   radial-gradient(ellipse at 85% 95%, rgba(240,200,170,.55), transparent 45%),
@@ -12,56 +12,81 @@ body{width:1200px;height:1700px;overflow:hidden;background:#fbf1ea}
  font-family:'Cormorant Garamond',serif;color:#5a3a2e}
 .frame{position:absolute;inset:28px;border:2px solid #c9a35a;border-radius:6px}
 .frame2{position:absolute;inset:40px;border:1px solid rgba(201,163,90,.45);border-radius:4px}
-.spark{position:absolute;border-radius:50%;background:#d4a64e;box-shadow:0 0 8px rgba(212,166,78,.7)}
+#deco{position:absolute;inset:0;pointer-events:none}
 .gold{background:linear-gradient(180deg,#e9c46a 0%,#c4902f 45%,#9a6a1c 75%,#d8ac52 100%);
  -webkit-background-clip:text;background-clip:text;color:transparent}
-.top{position:absolute;top:80px;width:100%;text-align:center}
-.top .script{font-family:'Marck Script',cursive;font-size:120px;line-height:1}
-.top .big{font-family:'Playfair Display',serif;font-weight:900;font-size:112px;letter-spacing:8px;line-height:1.15;
+.top{position:absolute;top:150px;width:100%;text-align:center}
+.top .script{font-family:'Marck Script',cursive;font-size:105px;line-height:1}
+.top .big{font-family:'Playfair Display',serif;font-weight:900;font-size:104px;letter-spacing:7px;line-height:1.15;
  filter:drop-shadow(0 3px 6px rgba(150,100,40,.25))}
-.photo{position:absolute;background:#fbf6ec;padding:14px 14px 14px;border-radius:4px;
- box-shadow:0 16px 34px rgba(120,70,40,.28),0 0 0 2px #d4ab5e}
-.photo .in{width:100%;height:100%;overflow:hidden}.photo img{display:block;width:100%;height:100%;object-fit:cover}
-.p1{left:70px;top:430px;width:350px;height:470px;transform:rotate(-7deg)}
-.p2{right:70px;top:430px;width:350px;height:470px;transform:rotate(7deg)}
-.p3{left:325px;top:400px;width:550px;height:640px;z-index:2}
-.p1 img{object-position:50% 40%;transform:scale(1.35);transform-origin:50% 60%}
-.p2 img{object-position:50% 35%;transform:scale(1.3);transform-origin:45% 55%}
-.p3 img{object-position:50% 45%;transform:scale(1.22);transform-origin:50% 62%}
-.ribbon{position:absolute;z-index:3;left:50%;top:1010px;transform:translateX(-50%);
- font-family:'Playfair Display',serif;font-weight:700;font-size:26px;letter-spacing:6px;
- background:linear-gradient(90deg,#b8862f,#f3d98f,#b8862f);color:#1a130a;padding:10px 34px;border-radius:3px;
- box-shadow:0 6px 18px rgba(0,0,0,.5);white-space:nowrap}
-.wish{position:absolute;top:1110px;left:110px;right:110px;text-align:center;
- font-style:italic;font-weight:600;font-size:62px;line-height:1.3;color:#6b3f33}
-.love{position:absolute;top:1385px;width:100%;text-align:center;
+.photo{position:absolute;background:#fffdf8;padding:12px;border-radius:4px;
+ box-shadow:0 14px 30px rgba(120,70,40,.25),0 0 0 2px #d4ab5e}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+/* 3:4 frames = same ratio as the original photos, so nothing is cropped */
+.p1{left:58px;top:465px;width:324px;height:432px;transform:rotate(-3deg)}
+.p3{left:405px;top:430px;width:390px;height:520px;z-index:2}
+.p2{right:58px;top:465px;width:324px;height:432px;transform:rotate(3deg)}
+.wish{position:absolute;top:1000px;left:225px;right:225px;text-align:center;
+ font-style:italic;font-weight:600;font-size:56px;line-height:1.28;color:#6b3f33}
+.love{position:absolute;top:1390px;width:100%;text-align:center;
  font-family:'Marck Script',cursive;font-size:140px;line-height:1;filter:drop-shadow(0 3px 8px rgba(180,120,50,.25))}
-.heart{color:#d9455b;-webkit-text-fill-color:#d9455b;font-family:serif;font-size:90px;vertical-align:middle}
-.sign{position:absolute;bottom:78px;width:100%;text-align:center;font-weight:600;font-size:30px;letter-spacing:2px;color:#e6c06e}
-.divider{display:inline-block;width:90px;height:1px;background:#c9a35a;vertical-align:middle;margin:0 18px}
 </style></head>
-<body><div class="poster" id="poster">
+<body><div class="poster">
  <div class="frame"></div><div class="frame2"></div>
- <div id="sparks"></div>
+ <svg id="deco" width="1200" height="1700" viewBox="0 0 1200 1700"></svg>
  <div class="top">
   <div class="script gold">Честит</div>
   <div class="big gold">РОЖДЕН ДЕН!</div>
  </div>
- <div class="photo p1"><div class="in"><img src="p1.jpg"></div></div>
- <div class="photo p2"><div class="in"><img src="p2.jpg"></div></div>
- <div class="photo p3"><div class="in"><img src="p3.jpg"></div></div>
- <div class="wish">
-  Бъди здрава, щастлива и винаги усмихната!
-  Нека всеки ден ти носи радост и любов!
- </div>
- <div class="love"><span class="heart">♥</span> <span class="gold">Обичаме те!</span> <span class="heart">♥</span></div>
+ <div class="photo p1"><img src="p1.jpg"></div>
+ <div class="photo p3"><img src="p3.jpg"></div>
+ <div class="photo p2"><img src="p2.jpg"></div>
+ <div class="wish">Бъди здрава, щастлива и винаги усмихната! Нека всеки ден ти носи радост и любов!</div>
+ <div class="love"><span class="gold">Обичаме те!</span></div>
 </div>
 <script>
-const s=document.getElementById('sparks');
-let seed=7;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
-for(let i=0;i<70;i++){const d=document.createElement('div');d.className='spark';
- const z=2+r()*5;let x=60+r()*1080,y=60+r()*1580;
- if(y>380&&y<1060&&x>60&&x<1140)continue;
- Object.assign(d.style,{left:x+'px',top:y+'px',width:z+'px',height:z+'px',opacity:.35+r()*.6});s.appendChild(d)}
+const svg=document.getElementById('deco'),NS='http://www.w3.org/2000/svg';
+const add=(tag,attrs,parent=svg)=>{const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e};
+let seed=11;const r=()=>(seed=(seed*9301+49297)%233280)/233280;
+const defs=add('defs',{});
+const colors=[['#f6c1c7','#d9707f'],['#fbe3a6','#d4a243'],['#fff6ee','#d9c2ad'],['#f3a6b4','#c25369'],['#e8cfa0','#b98a3c']];
+colors.forEach((c,i)=>{const g=add('radialGradient',{id:'b'+i,cx:'35%',cy:'30%',r:'75%'},defs);
+ add('stop',{offset:'0%','stop-color':'#ffffff'},g);add('stop',{offset:'25%','stop-color':c[0]},g);add('stop',{offset:'100%','stop-color':c[1]},g);});
+
+function bunting(x1,x2,y,sag){
+ add('path',{d:`M${x1} ${y} Q ${(x1+x2)/2} ${y+sag*2} ${x2} ${y}`,stroke:'#c9a35a','stroke-width':3,fill:'none'});
+ const n=11;for(let i=0;i<n;i++){const t=(i+.5)/n;const x=(1-t)*(1-t)*x1+2*(1-t)*t*(x1+x2)/2+t*t*x2;
+  const yy=(1-t)*(1-t)*y+2*(1-t)*t*(y+sag*2)+t*t*y;
+  add('path',{d:`M${x-24} ${yy} L${x+24} ${yy} L${x} ${yy+50} Z`,fill:`url(#b${i%5})`,stroke:'#c9a35a','stroke-width':1.5});}
+}
+bunting(40,1160,52,40);
+
+function balloon(x,y,s,ci,sx,sy){
+ add('path',{d:`M${x} ${y+60*s} C ${x-12} ${y+120*s}, ${x+14} ${y+170*s}, ${sx} ${sy}`,stroke:'#b98a3c','stroke-width':2,fill:'none'});
+ add('ellipse',{cx:x,cy:y,rx:46*s,ry:58*s,fill:`url(#b${ci})`});
+ add('path',{d:`M${x-8*s} ${y+66*s} L${x+8*s} ${y+66*s} L${x} ${y+56*s} Z`,fill:colors[ci][1]});
+}
+balloon(100,1330,1.0,3,145,1620);balloon(168,1270,.95,1,145,1620);balloon(135,1405,.85,2,145,1620);
+balloon(1100,1330,1.0,0,1055,1620);balloon(1032,1270,.95,4,1055,1620);balloon(1065,1405,.85,2,1055,1620);
+add('path',{d:'M135 1620 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});add('path',{d:'M1045 1620 l10 -8 l10 8 l-10 6z',fill:'#c9a35a'});
+
+function heart(x,y,s,c,rot=0){add('path',{d:'M0 6 C0 -4 14 -4 14 6 C14 -4 28 -4 28 6 C28 16 14 24 14 30 C14 24 0 16 0 6Z',
+ fill:c,transform:`translate(${x},${y}) rotate(${rot}) scale(${s})`});}
+function star(x,y,s,c){const pts=[];for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?s*.45:s;pts.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1))}
+ add('polygon',{points:pts.join(' '),fill:c});}
+
+heart(140,175,1.6,'#e08a98',-15);heart(1015,180,1.6,'#e08a98',15);
+star(300,190,16,'#d4a64e');star(905,190,16,'#d4a64e');star(120,330,10,'#e8c77d');star(1080,330,10,'#e8c77d');
+star(600,1590,14,'#d4a64e');star(540,1600,8,'#e8c77d');star(660,1600,8,'#e8c77d');
+add('path',{d:'M430 1345 L560 1345 M640 1345 L770 1345',stroke:'#c9a35a','stroke-width':2});
+heart(586,1331,1,'#d9707f');
+
+const conf=['#e08a98','#d4a64e','#f3c9a8','#c25369','#e8c77d'];
+for(let i=0;i<120;i++){const x=55+r()*1090,y=110+r()*1540;
+ if(y>410&&y<970)continue; if(y>130&&y<420&&x>200&&x<1000)continue; if(y>980&&y<1560&&x>200&&x<1000)continue; if(y>1180&&(x<230||x>970))continue;
+ const c=conf[i%5],k=r();
+ if(k<.4)add('rect',{x,y,width:6+r()*6,height:12+r()*8,fill:c,transform:`rotate(${r()*180} ${x} ${y})`,opacity:.85});
+ else if(k<.75)add('circle',{cx:x,cy:y,r:2+r()*4,fill:c,opacity:.8});
+ else star(x,y,5+r()*6,c);}
 </script>
 </body></html>
