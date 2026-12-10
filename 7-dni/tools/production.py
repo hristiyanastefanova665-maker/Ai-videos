@@ -15,7 +15,10 @@ KF_EMPTY = ("Replace Image 1 with one wide cinematic 16:9 illustration in the ex
             "Scene: {scene} No people unless described. No text, no letters, no frames or panels.")
 
 ALL = ["gabriela", "hristo", "pamela", "gabriela2", "hristiyana", "miroslav", "preslava", "filip", "dimitar", "lacho"]
-GROUP = "ten young friends in dark clothes"
+GROUP = ("ten young friends: a girl with curly caramel hair pinned up, a guy in a backwards black cap and black hoodie, "
+         "a platinum blonde girl, a girl with long burgundy-red hair in a black fishnet top, a girl with long dark brown hair in a LIGHT GREY hoodie, "
+         "a bearded guy with short curly hair in a black puffer jacket, a girl with long dark wavy hair, a boy with thick brown curls in a black hoodie, "
+         "a guy with a short fade and goatee in a black t-shirt, and a guy with side-swept hair and stubble")
 
 SHOTS = [
     # ---------- cold open
