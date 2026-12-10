@@ -1,0 +1,1417 @@
+{
+ "title": "7 ДНИ",
+ "fps": 24,
+ "resolution": [
+  1920,
+  1080
+ ],
+ "style": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified.",
+ "negative": "3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text",
+ "duration": 188.95,
+ "vo_blocks": [
+  {
+   "block": 1,
+   "src_in": 0.0,
+   "src_out": 3.94,
+   "film_in": 16.0,
+   "film_out": 19.94
+  },
+  {
+   "block": 2,
+   "src_in": 4.36,
+   "src_out": 8.6,
+   "film_in": 20.36,
+   "film_out": 24.6
+  },
+  {
+   "block": 3,
+   "src_in": 9.05,
+   "src_out": 12.55,
+   "film_in": 25.05,
+   "film_out": 28.55
+  },
+  {
+   "block": 4,
+   "src_in": 12.99,
+   "src_out": 16.78,
+   "film_in": 28.99,
+   "film_out": 32.78
+  },
+  {
+   "block": 5,
+   "src_in": 17.41,
+   "src_out": 20.03,
+   "film_in": 33.41,
+   "film_out": 36.03
+  },
+  {
+   "block": 6,
+   "src_in": 20.41,
+   "src_out": 27.55,
+   "film_in": 36.41,
+   "film_out": 43.55
+  },
+  {
+   "block": 7,
+   "src_in": 27.92,
+   "src_out": 32.3,
+   "film_in": 49.92,
+   "film_out": 54.3
+  },
+  {
+   "block": 8,
+   "src_in": 32.64,
+   "src_out": 36.61,
+   "film_in": 54.64,
+   "film_out": 58.61
+  },
+  {
+   "block": 9,
+   "src_in": 36.99,
+   "src_out": 38.51,
+   "film_in": 58.99,
+   "film_out": 60.51
+  },
+  {
+   "block": 10,
+   "src_in": 38.98,
+   "src_out": 40.49,
+   "film_in": 60.98,
+   "film_out": 62.49
+  },
+  {
+   "block": 11,
+   "src_in": 40.81,
+   "src_out": 47.43,
+   "film_in": 66.81,
+   "film_out": 73.43
+  },
+  {
+   "block": 12,
+   "src_in": 47.79,
+   "src_out": 50.55,
+   "film_in": 73.79,
+   "film_out": 76.55
+  },
+  {
+   "block": 13,
+   "src_in": 50.87,
+   "src_out": 53.73,
+   "film_in": 76.87,
+   "film_out": 79.73
+  },
+  {
+   "block": 14,
+   "src_in": 54.25,
+   "src_out": 58.45,
+   "film_in": 80.25,
+   "film_out": 84.45
+  },
+  {
+   "block": 15,
+   "src_in": 58.8,
+   "src_out": 70.35,
+   "film_in": 89.8,
+   "film_out": 101.35
+  },
+  {
+   "block": 16,
+   "src_in": 70.77,
+   "src_out": 73.54,
+   "film_in": 101.77,
+   "film_out": 104.54
+  },
+  {
+   "block": 17,
+   "src_in": 73.91,
+   "src_out": 75.75,
+   "film_in": 104.91,
+   "film_out": 106.75
+  },
+  {
+   "block": 18,
+   "src_in": 76.13,
+   "src_out": 87.55,
+   "film_in": 111.13,
+   "film_out": 122.55
+  },
+  {
+   "block": 19,
+   "src_in": 87.87,
+   "src_out": 89.87,
+   "film_in": 122.87,
+   "film_out": 124.87
+  },
+  {
+   "block": 20,
+   "src_in": 90.39,
+   "src_out": 91.24,
+   "film_in": 130.39,
+   "film_out": 131.24
+  },
+  {
+   "block": 21,
+   "src_in": 91.59,
+   "src_out": 96.68,
+   "film_in": 131.59,
+   "film_out": 136.68
+  },
+  {
+   "block": 22,
+   "src_in": 97.12,
+   "src_out": 98.27,
+   "film_in": 137.12,
+   "film_out": 138.27
+  },
+  {
+   "block": 23,
+   "src_in": 98.65,
+   "src_out": 103.29,
+   "film_in": 141.65,
+   "film_out": 146.29
+  },
+  {
+   "block": 24,
+   "src_in": 103.59,
+   "src_out": 105.01,
+   "film_in": 154.59,
+   "film_out": 156.01
+  },
+  {
+   "block": 25,
+   "src_in": 105.35,
+   "src_out": 112.9,
+   "film_in": 158.35,
+   "film_out": 165.9
+  },
+  {
+   "block": 26,
+   "src_in": 113.2,
+   "src_out": 115.95,
+   "film_in": 166.2,
+   "film_out": 168.95
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "id": "C.01",
+   "scene": 0,
+   "scene_title": "COLD OPEN + TITLE",
+   "location": "Night exterior, VHS static",
+   "start": 0.0,
+   "end": 5.33,
+   "dur": 5.33,
+   "camera": "Wide, slow push-in, VHS tracking glitches",
+   "action": "Rainy night, old Bulgarian apartment block; one window glows TV-blue. Static flickers over the image.",
+   "characters": [],
+   "sfx": "rain, distant thunder, low drone, VHS hiss",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Night exterior, VHS static. Camera: Wide, slow push-in, VHS tracking glitches. Action: Rainy night, old Bulgarian apartment block; one window glows TV-blue. Static flickers over the image. No faces visible (hands / objects / environment only).. Clip length 5s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 2,
+   "id": "C.02",
+   "scene": 0,
+   "scene_title": "COLD OPEN + TITLE",
+   "location": "Night exterior, VHS static",
+   "start": 5.33,
+   "end": 10.67,
+   "dur": 5.33,
+   "camera": "Slow push-in to an old shelf",
+   "action": "Inside the dark flat: dust drifts in a blue beam over a shelf of old objects. Hold, then the image tears into static.",
+   "characters": [],
+   "sfx": "static swell, cut to silence",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Night exterior, VHS static. Camera: Slow push-in to an old shelf. Action: Inside the dark flat: dust drifts in a blue beam over a shelf of old objects. Hold, then the image tears into static. No faces visible (hands / objects / environment only).. Clip length 5s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 3,
+   "id": "C.03",
+   "scene": 0,
+   "scene_title": "COLD OPEN + TITLE",
+   "location": "Night exterior, VHS static",
+   "start": 10.67,
+   "end": 16.0,
+   "dur": 5.33,
+   "camera": "Static title card",
+   "action": "Title «7 ДНИ» in a torn blood-red brushstroke, Cyrillic, white distressed lettering, flickers through VHS static and settles.",
+   "characters": [],
+   "sfx": "bass hit, tape warble",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Night exterior, VHS static. Camera: Static title card. Action: Title «7 ДНИ» in a torn blood-red brushstroke, Cyrillic, white distressed lettering, flickers through VHS static and settles. No faces visible (hands / objects / environment only).. Clip length 5s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 4,
+   "id": "S1.01",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 16.0,
+   "end": 19.84,
+   "dur": 3.84,
+   "camera": "Wide establishing, slow dolly-in",
+   "action": "Living room at night. All ten friends sprawled on sofa, armchair and floor cushions around an old TV: snacks, blankets, laughter.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "room tone, laughter, light piano",
+   "vo_blocks": [
+    1
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Wide establishing, slow dolly-in. Action: Living room at night. All ten friends sprawled on sofa, armchair and floor cushions around an old TV: snacks, blankets, laughter. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 5,
+   "id": "S1.02",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 19.84,
+   "end": 23.04,
+   "dur": 3.2,
+   "camera": "Medium, gentle handheld",
+   "action": "Габриела, Памела and Преслава scroll a streaming menu on a phone and laptop, arguing playfully over what to watch.",
+   "characters": [
+    "gabriela",
+    "pamela",
+    "preslava"
+   ],
+   "sfx": "chatter, UI clicks",
+   "vo_blocks": [
+    1,
+    2
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Medium, gentle handheld. Action: Габриела, Памела and Преслава scroll a streaming menu on a phone and laptop, arguing playfully over what to watch. Characters: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 6,
+   "id": "S1.03",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 23.04,
+   "end": 26.24,
+   "dur": 3.2,
+   "camera": "Medium two-shot over the coffee table",
+   "action": "Христо points the remote at the TV; Мирослав shakes his head; Лъчо shrugs and leans back.",
+   "characters": [
+    "hristo",
+    "miroslav",
+    "lacho"
+   ],
+   "sfx": "remote clicks",
+   "vo_blocks": [
+    2,
+    3
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Medium two-shot over the coffee table. Action: Христо points the remote at the TV; Мирослав shakes his head; Лъчо shrugs and leans back. Characters: Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 7,
+   "id": "S1.04",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 26.24,
+   "end": 30.08,
+   "dur": 3.84,
+   "camera": "Locked wide, time-lapse",
+   "action": "Wall clock hands sweep two hours. The group slumps: Филип yawns, Димитър stares at his phone, Габриела №2 rolls her eyes, Християна hugs her knees in her grey hoodie.",
+   "characters": [
+    "filip",
+    "dimitar",
+    "gabriela2",
+    "hristiyana"
+   ],
+   "sfx": "clock ticking sped up, sighs",
+   "vo_blocks": [
+    3,
+    4
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Locked wide, time-lapse. Action: Wall clock hands sweep two hours. The group slumps: Филип yawns, Димитър stares at his phone, Габриела №2 rolls her eyes, Християна hugs her knees in her grey hoodie. Characters: Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 8,
+   "id": "S1.05",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 30.08,
+   "end": 33.28,
+   "dur": 3.2,
+   "camera": "Close-up, rack focus",
+   "action": "A hand pulls a dusty, unlabelled black VHS cassette from under an old cabinet; dust falls in the TV glow. Friends lean in, curious.",
+   "characters": [
+    "hristo",
+    "filip",
+    "hristiyana"
+   ],
+   "sfx": "scrape, dust puff, music drops",
+   "vo_blocks": [
+    4
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Close-up, rack focus. Action: A hand pulls a dusty, unlabelled black VHS cassette from under an old cabinet; dust falls in the TV glow. Friends lean in, curious. Characters: Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 9,
+   "id": "S1.06",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 33.28,
+   "end": 35.84,
+   "dur": 2.56,
+   "camera": "Extreme close-up",
+   "action": "Hands push the cassette into an old VCR. Mechanism swallows it, red LED blinks on.",
+   "characters": [],
+   "sfx": "VHS insertion clunk, motor whirr",
+   "vo_blocks": [
+    5
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Extreme close-up. Action: Hands push the cassette into an old VCR. Mechanism swallows it, red LED blinks on. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 10,
+   "id": "S1.07",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 35.84,
+   "end": 38.72,
+   "dur": 2.88,
+   "camera": "Wide, lights die",
+   "action": "The lamp flickers out. Only the TV lights the room; ten faces glow blue in the dark.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "static burst, silence",
+   "vo_blocks": [
+    5,
+    6
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Wide, lights die. Action: The lamp flickers out. Only the TV lights the room; ten faces glow blue in the dark. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 11,
+   "id": "S1.08",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 38.72,
+   "end": 42.56,
+   "dur": 3.84,
+   "camera": "Slow push-in on TV screen",
+   "action": "Old distorted footage: tracking lines, a blurred forest, a flickering candle, a church window, frames tearing.",
+   "characters": [],
+   "sfx": "warped tape audio, whispers",
+   "vo_blocks": [
+    6
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Slow push-in on TV screen. Action: Old distorted footage: tracking lines, a blurred forest, a flickering candle, a church window, frames tearing. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 12,
+   "id": "S1.09",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 42.56,
+   "end": 45.44,
+   "dur": 2.88,
+   "camera": "Extreme close-up on screen",
+   "action": "Footage ends. Red burned-in countdown appears: «7 ДНИ».",
+   "characters": [],
+   "sfx": "low boom, then silence",
+   "vo_blocks": [
+    6
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Extreme close-up on screen. Action: Footage ends. Red burned-in countdown appears: «7 ДНИ». No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 13,
+   "id": "S1.10",
+   "scene": 1,
+   "scene_title": "НОЩТА НА ФИЛМА",
+   "location": "Living room, night",
+   "start": 45.44,
+   "end": 49.92,
+   "dur": 4.48,
+   "camera": "Slow lateral pan across faces (shock hold)",
+   "action": "Wide eyes, frozen breath: all ten friends stare at the screen, TV light pulsing on them.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "heartbeat drone",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Living room, night. Camera: Slow lateral pan across faces (shock hold). Action: Wide eyes, frozen breath: all ten friends stare at the screen, TV light pulsing on them. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 14,
+   "id": "S2.01",
+   "scene": 2,
+   "scene_title": "НА СЛЕДВАЩАТА СУТРИН",
+   "location": "Café, morning",
+   "start": 49.92,
+   "end": 52.99,
+   "dur": 3.07,
+   "camera": "Wide establishing, morning",
+   "action": "Cold blue-grey morning, small café with fogged windows. The group at a long table.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "street ambience, espresso machine",
+   "vo_blocks": [
+    7
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Café, morning. Camera: Wide establishing, morning. Action: Cold blue-grey morning, small café with fogged windows. The group at a long table. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 15,
+   "id": "S2.02",
+   "scene": 2,
+   "scene_title": "НА СЛЕДВАЩАТА СУТРИН",
+   "location": "Café, morning",
+   "start": 52.99,
+   "end": 56.68,
+   "dur": 3.69,
+   "camera": "Over-the-shoulder, Мирослав to Памела",
+   "action": "Coffee cups, tired faces, quiet nervous talk; Памела laughs it off, Мирослав isn't convinced.",
+   "characters": [
+    "miroslav",
+    "pamela",
+    "gabriela",
+    "lacho"
+   ],
+   "sfx": "cups, murmurs",
+   "vo_blocks": [
+    7,
+    8
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Café, morning. Camera: Over-the-shoulder, Мирослав to Памела. Action: Coffee cups, tired faces, quiet nervous talk; Памела laughs it off, Мирослав isn't convinced. Characters: Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 16,
+   "id": "S2.03",
+   "scene": 2,
+   "scene_title": "НА СЛЕДВАЩАТА СУТРИН",
+   "location": "Café, morning",
+   "start": 56.68,
+   "end": 59.44,
+   "dur": 2.76,
+   "camera": "Extreme close-up, phones on the table",
+   "action": "Ten phones vibrate and light up at once. Notification: «ОСТАВАТ ВИ 6 ДНИ.»",
+   "characters": [],
+   "sfx": "ten notification chimes overlapping",
+   "vo_blocks": [
+    8,
+    9
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Café, morning. Camera: Extreme close-up, phones on the table. Action: Ten phones vibrate and light up at once. Notification: «ОСТАВАТ ВИ 6 ДНИ.» No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 17,
+   "id": "S2.04",
+   "scene": 2,
+   "scene_title": "НА СЛЕДВАЩАТА СУТРИН",
+   "location": "Café, morning",
+   "start": 59.44,
+   "end": 62.51,
+   "dur": 3.07,
+   "camera": "Quick cut montage",
+   "action": "Same message on phones in the hands of Габриела, Христо, Филип and Димитър.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "filip",
+    "dimitar"
+   ],
+   "sfx": "chimes, music sting",
+   "vo_blocks": [
+    9,
+    10
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Café, morning. Camera: Quick cut montage. Action: Same message on phones in the hands of Габриела, Христо, Филип and Димитър. Characters: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 18,
+   "id": "S2.05",
+   "scene": 2,
+   "scene_title": "НА СЛЕДВАЩАТА СУТРИН",
+   "location": "Café, morning",
+   "start": 62.51,
+   "end": 66.81,
+   "dur": 4.3,
+   "camera": "Medium wide, slow push-in",
+   "action": "Smiles disappear. Християна covers her mouth, Лъчо stands up; the group agrees to look for help, grabbing jackets.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "chairs scrape, door bell",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Café, morning. Camera: Medium wide, slow push-in. Action: Smiles disappear. Християна covers her mouth, Лъчо stands up; the group agrees to look for help, grabbing jackets. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 19,
+   "id": "S3.01",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 66.81,
+   "end": 69.72,
+   "dur": 2.91,
+   "camera": "Tracking from behind",
+   "action": "Dark corridor; a heavy wooden door creaks open onto a candlelit room. The friends step in.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "door creak, floorboards",
+   "vo_blocks": [
+    11
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Tracking from behind. Action: Dark corridor; a heavy wooden door creaks open onto a candlelit room. The friends step in. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 20,
+   "id": "S3.02",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 69.72,
+   "end": 72.63,
+   "dur": 2.91,
+   "camera": "Low angle, slow tilt up",
+   "action": "Екзорсист turns from the candles and raises the large golden cross.",
+   "characters": [
+    "exorcist"
+   ],
+   "sfx": "candle flutter, low choir",
+   "vo_blocks": [
+    11
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Low angle, slow tilt up. Action: Екзорсист turns from the candles and raises the large golden cross. Characters: Екзорсист (older man, long wavy grey hair, full grey-white beard, deep-set stern eyes, black cassock robe, gold chain with cross pendant, holds a large ornate golden cross). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 21,
+   "id": "S3.03",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 72.63,
+   "end": 76.12,
+   "dur": 3.49,
+   "camera": "Close-up, slow push-in",
+   "action": "Екзорсист speaks gravely, candlelight on the grey beard and deep eyes.",
+   "characters": [
+    "exorcist"
+   ],
+   "sfx": "whispers under VO",
+   "vo_blocks": [
+    11,
+    12
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Close-up, slow push-in. Action: Екзорсист speaks gravely, candlelight on the grey beard and deep eyes. Characters: Екзорсист (older man, long wavy grey hair, full grey-white beard, deep-set stern eyes, black cassock robe, gold chain with cross pendant, holds a large ornate golden cross). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 22,
+   "id": "S3.04",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 76.12,
+   "end": 80.78,
+   "dur": 4.66,
+   "camera": "Insert montage on old table and parchment",
+   "action": "Four ritual ingredients, labelled by hand in Bulgarian: «Змийска кожа» (shed snakeskin), «Череп на куче» (clean old dog skull), «Пръст на жив човек» (a small wax-sealed wooden box – never shown open), «Пръст от скорошен гроб» (glass jar of dark earth).",
+   "characters": [],
+   "sfx": "each item: soft bass pulse",
+   "vo_blocks": [
+    12,
+    13,
+    14
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Insert montage on old table and parchment. Action: Four ritual ingredients, labelled by hand in Bulgarian: «Змийска кожа» (shed snakeskin), «Череп на куче» (clean old dog skull), «Пръст на жив човек» (a small wax-sealed wooden box – never shown open), «Пръст от скорошен гроб» (glass jar of dark earth). No faces visible (hands / objects / environment only).. Clip length 5s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 23,
+   "id": "S3.05",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 80.78,
+   "end": 83.69,
+   "dur": 2.91,
+   "camera": "Over-the-shoulder from Екзорсист",
+   "action": "The friends listen carefully; Филип and Димитър exchange a look.",
+   "characters": [
+    "exorcist",
+    "filip",
+    "dimitar",
+    "hristiyana",
+    "preslava"
+   ],
+   "sfx": "silence, candle",
+   "vo_blocks": [
+    14
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Over-the-shoulder from Екзорсист. Action: The friends listen carefully; Филип and Димитър exchange a look. Characters: Екзорсист (older man, long wavy grey hair, full grey-white beard, deep-set stern eyes, black cassock robe, gold chain with cross pendant, holds a large ornate golden cross); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 24,
+   "id": "S3.06",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 83.69,
+   "end": 87.18,
+   "dur": 3.49,
+   "camera": "Montage, night (gap, no VO)",
+   "action": "Flashlights: a cemetery gate, a jar being closed, a cloth bag pulled tight. Nothing graphic shown.",
+   "characters": [
+    "hristo",
+    "miroslav",
+    "gabriela2"
+   ],
+   "sfx": "footsteps, gate creak, owl",
+   "vo_blocks": [
+    14
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Montage, night (gap, no VO). Action: Flashlights: a cemetery gate, a jar being closed, a cloth bag pulled tight. Nothing graphic shown. Characters: Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 25,
+   "id": "S3.07",
+   "scene": 3,
+   "scene_title": "ЕКЗОРСИСТЪТ",
+   "location": "Dark candlelit room",
+   "start": 87.18,
+   "end": 89.8,
+   "dur": 2.62,
+   "camera": "Wide, dusk",
+   "action": "With the bag of objects, the group heads back toward the exorcist along a forest road.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "wind, footsteps",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Dark candlelit room. Camera: Wide, dusk. Action: With the bag of objects, the group heads back toward the exorcist along a forest road. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 26,
+   "id": "S4.01",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 89.8,
+   "end": 93.52,
+   "dur": 3.72,
+   "camera": "Tracking from behind, slow",
+   "action": "Forest path in heavy fog, flashlight beams. The ten walk in a loose line.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "forest ambience, wind, footsteps",
+   "vo_blocks": [
+    15
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Tracking from behind, slow. Action: Forest path in heavy fog, flashlight beams. The ten walk in a loose line. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 27,
+   "id": "S4.02",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 93.52,
+   "end": 96.57,
+   "dur": 3.05,
+   "camera": "Medium, figure emerges",
+   "action": "A lantern glows; Гледачката steps out of the fog onto the path.",
+   "characters": [
+    "fortune_teller"
+   ],
+   "sfx": "lantern creak, music stops",
+   "vo_blocks": [
+    15
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Medium, figure emerges. Action: A lantern glows; Гледачката steps out of the fog onto the path. Characters: Гледачката (elderly woman, weathered olive face, silver-grey hair under a dark burgundy headscarf, layered black shawl with faded embroidery, many thin bracelets, holds a small brass lantern, kind but frightened eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 28,
+   "id": "S4.03",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 96.57,
+   "end": 99.96,
+   "dur": 3.39,
+   "camera": "Close-up",
+   "action": "She studies their faces and her expression darkens with concern.",
+   "characters": [
+    "fortune_teller"
+   ],
+   "sfx": "low drone",
+   "vo_blocks": [
+    15
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Close-up. Action: She studies their faces and her expression darkens with concern. Characters: Гледачката (elderly woman, weathered olive face, silver-grey hair under a dark burgundy headscarf, layered black shawl with faded embroidery, many thin bracelets, holds a small brass lantern, kind but frightened eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 29,
+   "id": "S4.04",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 99.96,
+   "end": 104.36,
+   "dur": 4.4,
+   "camera": "Over-the-shoulder from the friends",
+   "action": "She warns them that the exorcist has bad intentions. Преслава and Габриела №2 react.",
+   "characters": [
+    "fortune_teller",
+    "preslava",
+    "gabriela2"
+   ],
+   "sfx": "whisper layer",
+   "vo_blocks": [
+    15,
+    16
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Over-the-shoulder from the friends. Action: She warns them that the exorcist has bad intentions. Преслава and Габриела №2 react. Characters: Гледачката (elderly woman, weathered olive face, silver-grey hair under a dark burgundy headscarf, layered black shawl with faded embroidery, many thin bracelets, holds a small brass lantern, kind but frightened eyes); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 30,
+   "id": "S4.05",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 104.36,
+   "end": 107.74,
+   "dur": 3.39,
+   "camera": "Medium, circling camera",
+   "action": "Suspicious looks pass around the group; Христо glances back down the path; Мирослав shakes his head.",
+   "characters": [
+    "hristo",
+    "miroslav",
+    "pamela",
+    "lacho"
+   ],
+   "sfx": "heartbeat",
+   "vo_blocks": [
+    16,
+    17
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Medium, circling camera. Action: Suspicious looks pass around the group; Христо glances back down the path; Мирослав shakes his head. Characters: Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 31,
+   "id": "S4.06",
+   "scene": 4,
+   "scene_title": "ГЛЕДАЧКАТА",
+   "location": "Forest path, fog",
+   "start": 107.74,
+   "end": 111.13,
+   "dur": 3.39,
+   "camera": "Wide, crane up",
+   "action": "They turn away from the road back and walk deeper into the forest.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "wind rises",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Forest path, fog. Camera: Wide, crane up. Action: They turn away from the road back and walk deeper into the forest. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 32,
+   "id": "S5.01",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 111.13,
+   "end": 114.24,
+   "dur": 3.11,
+   "camera": "Slow pan through deep forest",
+   "action": "Twisted roots, fog, moonlight; the group moves deeper.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "wind, branches creak",
+   "vo_blocks": [
+    18
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Slow pan through deep forest. Action: Twisted roots, fog, moonlight; the group moves deeper. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 33,
+   "id": "S5.02",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 114.24,
+   "end": 117.03,
+   "dur": 2.8,
+   "camera": "Flashlight reveal",
+   "action": "An old dusty book lies among the roots.",
+   "characters": [],
+   "sfx": "music sting",
+   "vo_blocks": [
+    18
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Flashlight reveal. Action: An old dusty book lies among the roots. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 34,
+   "id": "S5.03",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 117.03,
+   "end": 120.14,
+   "dur": 3.11,
+   "camera": "Medium close-up",
+   "action": "Християна kneels and opens it; dust lifts off the cover.",
+   "characters": [
+    "hristiyana"
+   ],
+   "sfx": "page creak",
+   "vo_blocks": [
+    18
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Medium close-up. Action: Християна kneels and opens it; dust lifts off the cover. Characters: Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 35,
+   "id": "S5.04",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 120.14,
+   "end": 123.56,
+   "dur": 3.42,
+   "camera": "Extreme close-up of pages",
+   "action": "Strange symbols and unknown writing pulse with faint red light; wind flips the pages.",
+   "characters": [],
+   "sfx": "whispers, wind gust",
+   "vo_blocks": [
+    18,
+    19
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Extreme close-up of pages. Action: Strange symbols and unknown writing pulse with faint red light; wind flips the pages. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 36,
+   "id": "S5.05",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 123.56,
+   "end": 126.66,
+   "dur": 3.11,
+   "camera": "Medium, uneasy faces",
+   "action": "The friends exchange worried looks; Християна holds the book to her chest and they move on.",
+   "characters": [
+    "hristiyana",
+    "filip",
+    "pamela",
+    "dimitar"
+   ],
+   "sfx": "low drone",
+   "vo_blocks": [
+    19
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Medium, uneasy faces. Action: The friends exchange worried looks; Християна holds the book to her chest and they move on. Characters: Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 37,
+   "id": "S5.06",
+   "scene": 5,
+   "scene_title": "ПРОКЪЛНАТАТА КНИГА",
+   "location": "Deep forest",
+   "start": 126.66,
+   "end": 130.39,
+   "dur": 3.73,
+   "camera": "Crane up through trees",
+   "action": "A silhouette of an abandoned temple appears through the fog.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "choir swell, wind",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Deep forest. Camera: Crane up through trees. Action: A silhouette of an abandoned temple appears through the fog. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 38,
+   "id": "S6.01",
+   "scene": 6,
+   "scene_title": "ИЗОСТАВЕНИЯТ ХРАМ",
+   "location": "Abandoned temple",
+   "start": 130.39,
+   "end": 133.53,
+   "dur": 3.14,
+   "camera": "Wide interior, slow dolly",
+   "action": "Ancient temple: broken stone columns, cobwebs, dust in moonlight shafts, old candles. The friends enter.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "echoing footsteps, dripping",
+   "vo_blocks": [
+    20,
+    21
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple. Camera: Wide interior, slow dolly. Action: Ancient temple: broken stone columns, cobwebs, dust in moonlight shafts, old candles. The friends enter. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 39,
+   "id": "S6.02",
+   "scene": 6,
+   "scene_title": "ИЗОСТАВЕНИЯТ ХРАМ",
+   "location": "Abandoned temple",
+   "start": 133.53,
+   "end": 136.15,
+   "dur": 2.62,
+   "camera": "Medium, candlelight glint",
+   "action": "Behind a broken altar rail: a chest of tarnished gold, chalices and coins. Faces lit with amazement.",
+   "characters": [
+    "pamela",
+    "gabriela",
+    "hristo",
+    "lacho"
+   ],
+   "sfx": "metallic shimmer",
+   "vo_blocks": [
+    21
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple. Camera: Medium, candlelight glint. Action: Behind a broken altar rail: a chest of tarnished gold, chalices and coins. Faces lit with amazement. Characters: Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 40,
+   "id": "S6.03",
+   "scene": 6,
+   "scene_title": "ИЗОСТАВЕНИЯТ ХРАМ",
+   "location": "Abandoned temple",
+   "start": 136.15,
+   "end": 138.77,
+   "dur": 2.62,
+   "camera": "Medium close-up",
+   "action": "A second old book on the altar; Димитър opens it beside Християна.",
+   "characters": [
+    "dimitar",
+    "hristiyana"
+   ],
+   "sfx": "heavy page turn",
+   "vo_blocks": [
+    21,
+    22
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple. Camera: Medium close-up. Action: A second old book on the altar; Димитър opens it beside Християна. Characters: Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 41,
+   "id": "S6.04",
+   "scene": 6,
+   "scene_title": "ИЗОСТАВЕНИЯТ ХРАМ",
+   "location": "Abandoned temple",
+   "start": 138.77,
+   "end": 141.65,
+   "dur": 2.88,
+   "camera": "Extreme close-up of pages, then faces",
+   "action": "The pages show how to lift the curse of the first book. Realisation spreads across their faces.",
+   "characters": [
+    "hristiyana",
+    "dimitar",
+    "filip",
+    "preslava"
+   ],
+   "sfx": "music lifts, then cuts",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple. Camera: Extreme close-up of pages, then faces. Action: The pages show how to lift the curse of the first book. Realisation spreads across their faces. Characters: Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 42,
+   "id": "S7.01",
+   "scene": 7,
+   "scene_title": "МОНАХИНЯТА",
+   "location": "Abandoned temple, nave",
+   "start": 141.65,
+   "end": 144.04,
+   "dur": 2.39,
+   "camera": "Wide, slow push",
+   "action": "A candle gutters; a shadow slides across a column. A figure stands at the end of the nave.",
+   "characters": [],
+   "sfx": "candle flicker, echo",
+   "vo_blocks": [
+    23
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, nave. Camera: Wide, slow push. Action: A candle gutters; a shadow slides across a column. A figure stands at the end of the nave. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 43,
+   "id": "S7.02",
+   "scene": 7,
+   "scene_title": "МОНАХИНЯТА",
+   "location": "Abandoned temple, nave",
+   "start": 144.04,
+   "end": 147.02,
+   "dur": 2.98,
+   "camera": "Low angle, slow tilt",
+   "action": "Монахиня steps into the candlelight: pale face, dark eyes, wide grin.",
+   "characters": [
+    "nun"
+   ],
+   "sfx": "deep drone, whisper",
+   "vo_blocks": [
+    23
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, nave. Camera: Low angle, slow tilt. Action: Монахиня steps into the candlelight: pale face, dark eyes, wide grin. Characters: Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 44,
+   "id": "S7.03",
+   "scene": 7,
+   "scene_title": "МОНАХИНЯТА",
+   "location": "Abandoned temple, nave",
+   "start": 147.02,
+   "end": 150.6,
+   "dur": 3.58,
+   "camera": "Close-up, very slow push-in",
+   "action": "Монахиня speaks: to lift the other curse, one person must die.",
+   "characters": [
+    "nun"
+   ],
+   "sfx": "silence except VO",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, nave. Camera: Close-up, very slow push-in. Action: Монахиня speaks: to lift the other curse, one person must die. Characters: Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 45,
+   "id": "S7.04",
+   "scene": 7,
+   "scene_title": "МОНАХИНЯТА",
+   "location": "Abandoned temple, nave",
+   "start": 150.6,
+   "end": 155.37,
+   "dur": 4.77,
+   "camera": "Sequence of close-ups (long silence, no VO)",
+   "action": "Fear – Габриела; confusion – Филип; suspicion – Габриела №2; anxiety – Мирослав; hesitation – Памела; Лъчо swallows.",
+   "characters": [
+    "gabriela",
+    "filip",
+    "gabriela2",
+    "miroslav",
+    "pamela",
+    "lacho"
+   ],
+   "sfx": "only candle crackle",
+   "vo_blocks": [
+    24
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, nave. Camera: Sequence of close-ups (long silence, no VO). Action: Fear – Габриела; confusion – Филип; suspicion – Габриела №2; anxiety – Мирослав; hesitation – Памела; Лъчо swallows. Characters: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 5s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 46,
+   "id": "S7.05",
+   "scene": 7,
+   "scene_title": "МОНАХИНЯТА",
+   "location": "Abandoned temple, nave",
+   "start": 155.37,
+   "end": 158.35,
+   "dur": 2.98,
+   "camera": "Wide, frozen tableau",
+   "action": "Ten friends in a semicircle, nobody moves; the nun in the background shadows.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho",
+    "nun"
+   ],
+   "sfx": "silence",
+   "vo_blocks": [
+    24
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, nave. Camera: Wide, frozen tableau. Action: Ten friends in a semicircle, nobody moves; the nun in the background shadows. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes); plus Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 47,
+   "id": "S8.01",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 158.35,
+   "end": 161.14,
+   "dur": 2.79,
+   "camera": "Medium, eyes meet",
+   "action": "Христо, Християна and Мирослав exchange a decisive look and a slow nod.",
+   "characters": [
+    "hristo",
+    "hristiyana",
+    "miroslav"
+   ],
+   "sfx": "single piano note",
+   "vo_blocks": [
+    25
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Medium, eyes meet. Action: Христо, Християна and Мирослав exchange a decisive look and a slow nod. Characters: Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 48,
+   "id": "S8.02",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 161.14,
+   "end": 164.21,
+   "dur": 3.07,
+   "camera": "Close-up on hands",
+   "action": "They set the old VCR and a small CRT TV on the stone altar; the cursed cassette in a hand.",
+   "characters": [],
+   "sfx": "cable, plastic click",
+   "vo_blocks": [
+    25
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Close-up on hands. Action: They set the old VCR and a small CRT TV on the stone altar; the cursed cassette in a hand. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 49,
+   "id": "S8.03",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 164.21,
+   "end": 167.28,
+   "dur": 3.07,
+   "camera": "Wide, low angle",
+   "action": "Монахиня sits on a wooden chair, secured with heavy chains, facing the TV. Friends watch from the shadows.",
+   "characters": [
+    "nun",
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "chain clink, drone",
+   "vo_blocks": [
+    25,
+    26
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Wide, low angle. Action: Монахиня sits on a wooden chair, secured with heavy chains, facing the TV. Friends watch from the shadows. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes); plus Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 50,
+   "id": "S8.04",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 167.28,
+   "end": 169.51,
+   "dur": 2.23,
+   "camera": "Extreme close-up",
+   "action": "The cassette slides into the VCR; red LED.",
+   "characters": [],
+   "sfx": "VHS clunk",
+   "vo_blocks": [
+    26
+   ],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Extreme close-up. Action: The cassette slides into the VCR; red LED. No faces visible (hands / objects / environment only).. Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 51,
+   "id": "S8.05",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 169.51,
+   "end": 173.14,
+   "dur": 3.63,
+   "camera": "Close-up, flicker lighting",
+   "action": "The TV turns on; static light flickers across the nun's pale face, her eyes fixed on the screen.",
+   "characters": [
+    "nun"
+   ],
+   "sfx": "static, warped tape audio",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Close-up, flicker lighting. Action: The TV turns on; static light flickers across the nun's pale face, her eyes fixed on the screen. Characters: Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 52,
+   "id": "S8.06",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 173.14,
+   "end": 176.49,
+   "dur": 3.35,
+   "camera": "Slow pan across friends' faces",
+   "action": "Tense, serious faces lit blue by the screen, waiting.",
+   "characters": [
+    "gabriela",
+    "hristo",
+    "pamela",
+    "gabriela2",
+    "hristiyana",
+    "miroslav",
+    "preslava",
+    "filip",
+    "dimitar",
+    "lacho"
+   ],
+   "sfx": "heartbeat",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Slow pan across friends' faces. Action: Tense, serious faces lit blue by the screen, waiting. All ten friends, each exactly as on the reference sheet: Габриела (young woman, warm tan skin, voluminous caramel-brown curly hair pinned up in a loose updo with curls framing her face, small hoop earrings, thin gold necklace, black spaghetti-strap top, defined brows, mauve lips); Христо (young man, black baseball cap worn BACKWARDS, short dark hair, thin mustache and small chin goatee, black hoodie with drawstrings, intense heavy brows); Памела (young woman, very long wavy platinum-blonde hair with honey roots, centre part, tan skin, black tank top, glossy lips); Габриела №2 (young woman, very long straight dark hair with deep burgundy-red highlights, centre part, black fishnet mesh top over black, sharp eye make-up, red lips); Християна (young woman, long wavy dark-brown hair, soft oval face, big brown eyes, LIGHT GREY hoodie (the only grey hoodie in the group), natural pink lips); Мирослав (young man, short dark curly hair with faded sides, full dark trimmed beard, black quilted puffer jacket with zip and raised collar); Преслава (young woman, long wavy dark-brown/black hair falling over one shoulder, black strappy top, small earrings, warm skin, full lips); Филип (youngest-looking young man, THICK VOLUMINOUS CURLY brown hair on top, clean-shaven boyish face, black hoodie); Димитър (young man, SHORT dark hair with skin fade (no curls), thin mustache and light goatee, black crew-neck t-shirt); Лъчо (young man, short dark hair swept to the side with fade, light stubble beard, black t-shirt, slightly narrowed serious eyes). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 53,
+   "id": "S8.07",
+   "scene": 8,
+   "scene_title": "РЕШЕНИЕТО",
+   "location": "Abandoned temple, altar",
+   "start": 176.49,
+   "end": 180.95,
+   "dur": 4.46,
+   "camera": "Slow pull-back (final hold)",
+   "action": "The camera retreats through the dark temple: TV glow, chained silhouette, candles go out one by one. Cut to black.",
+   "characters": [
+    "nun"
+   ],
+   "sfx": "music swells, cuts to silence",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Abandoned temple, altar. Camera: Slow pull-back (final hold). Action: The camera retreats through the dark temple: TV glow, chained silhouette, candles go out one by one. Cut to black. Characters: Монахиня (nun with pale grey-white skin, dark sunken shadowed eyes, wide unsettling grin, black habit with white coif band, gold cross necklace; the most frightening figure in the film). Clip length 4s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  },
+  {
+   "n": 54,
+   "id": "END",
+   "scene": 9,
+   "scene_title": "END CARD",
+   "location": "Black",
+   "start": 180.95,
+   "end": 188.95,
+   "dur": 8.0,
+   "camera": "End card",
+   "action": "«7 ДНИ» red brushstroke on black, static fades out.",
+   "characters": [],
+   "sfx": "single low boom",
+   "vo_blocks": [],
+   "prompt": "Dark horror comic 2D animation, hand-drawn cinematic illustration, strong clean ink outlines, detailed painted backgrounds, expressive realistic faces, midnight blue and black palette with deep burgundy and blood-red accents, warm orange candlelight, atmospheric fog, film grain, 16:9, 24fps, smooth character animation, natural blinking. Match the attached character reference sheet exactly. NOT 3D, NOT photorealistic, NOT cute or childish, no extra people, no text unless specified. Location: Black. Camera: End card. Action: «7 ДНИ» red brushstroke on black, static fades out. No faces visible (hands / objects / environment only).. Clip length 8s. Negative: 3d render, photorealistic, anime chibi, cartoonish, bright colors, extra characters, duplicate faces, changed hairstyle, changed clothing, gore, blood splatter, deformed hands, misspelled text, latin letters in Bulgarian text"
+  }
+ ]
+}

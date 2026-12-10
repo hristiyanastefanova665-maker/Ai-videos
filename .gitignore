@@ -1,2 +1,5 @@
 node_modules/
 out/stills/
+7-dni/out/frames/
+7-dni/out/vo_timeline.wav
+__pycache__/
