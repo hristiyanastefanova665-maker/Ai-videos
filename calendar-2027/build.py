@@ -1,4 +1,4 @@
-"""Коледен календар 2027 в размер на визитка (85 x 55 mm, хоризонтален).
+"""Коледен календар 2027 в размер на визитка (55 x 85 mm, вертикален).
 
 Изход: calendar-2027.html, calendar-2027.pdf, calendar-2027.png (~600 dpi)
 """
@@ -100,8 +100,8 @@ def flakes() -> str:
     """Фини снежинки на фона (фиксиран seed – винаги еднакво разположение)."""
     rnd = random.Random(27)
     out = []
-    for _ in range(34):
-        x, y = rnd.uniform(2, 80), rnd.uniform(9, 50)
+    for _ in range(30):
+        x, y = rnd.uniform(1, 49), rnd.uniform(15, 79)
         s = rnd.uniform(1.6, 3.4)
         out.append(f'<svg class="bgflake" style="left:{x:.1f}mm;top:{y:.1f}mm;'
                    f'width:{s:.1f}mm;height:{s:.1f}mm"><use href="#flake"/></svg>')
@@ -115,53 +115,54 @@ HTML = f"""<!DOCTYPE html>
 @font-face {{ font-family: "Marck"; src: url("fonts/MarckScript.ttf"); }}
 @font-face {{ font-family: "Nunito"; src: url("fonts/Nunito-600.ttf"); font-weight: 600; }}
 @font-face {{ font-family: "Nunito"; src: url("fonts/Nunito-800.ttf"); font-weight: 800; }}
-@page {{ size: 85mm 55mm; margin: 0; }}
+@page {{ size: 55mm 85mm; margin: 0; }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
 body {{ font-family: "Nunito", sans-serif; }}
 
-.card {{ width: 85mm; height: 55mm; position: relative; overflow: hidden;
+.card {{ width: 55mm; height: 85mm; position: relative; overflow: hidden;
          /* рамка като захарен бастун */
          background: repeating-linear-gradient(45deg, {RED} 0 1.1mm, #fff 1.1mm 2.2mm,
                                                {GREEN} 2.2mm 3.3mm, #fff 3.3mm 4.4mm); }}
 .inner {{ position: absolute; inset: 1.1mm; background: {CREAM}; border-radius: 1.2mm;
           box-shadow: inset 0 0 0 .25mm {GOLD}; overflow: hidden;
-          padding: 0 1.6mm 1mm; display: flex; flex-direction: column; }}
+          padding: 0 1.5mm 1mm; display: flex; flex-direction: column; }}
 .bgflake {{ position: absolute; color: {GREEN}; opacity: .09; }}
 
 /* ---------- заглавна лента ---------- */
-.head {{ position: relative; flex: none; height: 7.2mm; margin: 0 -1.6mm .5mm;
+.head {{ position: relative; flex: none; height: 12.5mm; margin: 0 -1.5mm .8mm;
          background: linear-gradient(180deg, #13704A, {DARK_GREEN});
          border-bottom: .45mm solid {RED}; box-shadow: 0 .25mm 0 {GOLD};
-         display: flex; align-items: center; justify-content: center; color: #fff; }}
-.head .year {{ font-family: "Lobster"; font-size: 5.4mm; line-height: 1; color: #fff;
+         display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; }}
+.head .row {{ display: flex; align-items: center; }}
+.head .year {{ font-family: "Lobster"; font-size: 6.6mm; line-height: 1; color: #fff;
                text-shadow: 0 .2mm 0 rgba(0,0,0,.35); margin: 0 1.3mm; }}
-.head .wish {{ font-family: "Marck"; font-size: 2.55mm; color: #FBE7B0; line-height: 1; }}
-.head .holly {{ position: absolute; top: .3mm; width: 9.5mm; height: 6.5mm; }}
-.head .hl {{ left: .6mm; }}
-.head .hr {{ right: .6mm; transform: scaleX(-1); }}
-.head .tree {{ width: 3.6mm; height: 4.7mm; }}
+.head .wish {{ font-family: "Marck"; font-size: 2.45mm; color: #FBE7B0; line-height: 1; margin-top: .5mm; }}
+.head .holly {{ position: absolute; top: .4mm; width: 8.5mm; height: 5.8mm; }}
+.head .hl {{ left: .3mm; }}
+.head .hr {{ right: .3mm; transform: scaleX(-1); }}
+.head .tree {{ width: 4mm; height: 5.2mm; }}
 .head .hf {{ position: absolute; color: #fff; opacity: .55; }}
 .baub {{ position: absolute; top: 7.2mm; width: 1.9mm; height: 3.5mm; z-index: 2; }}
 
 /* ---------- месеци ---------- */
-.grid {{ position: relative; flex: 1; display: grid; grid-template-columns: repeat(4, 1fr);
-         grid-template-rows: repeat(3, 1fr); column-gap: 1.5mm; row-gap: .2mm; }}
+.grid {{ position: relative; flex: 1; display: grid; grid-template-columns: repeat(3, 1fr);
+         grid-template-rows: repeat(4, 1fr); column-gap: 1mm; row-gap: .3mm; }}
 .month {{ display: flex; flex-direction: column; }}
-.mname {{ font-family: "Lobster"; font-size: 2.35mm; color: {RED}; text-align: center;
+.mname {{ font-family: "Lobster"; font-size: 2.6mm; color: {RED}; text-align: center;
           line-height: 1.05; }}
 .mname::before, .mname::after {{ content: "❄"; font-family: "DejaVu Sans";
           color: {GREEN}; font-size: 1.2mm; vertical-align: .3mm; margin: 0 .6mm; opacity: .75; }}
 table {{ width: 100%; border-collapse: collapse; table-layout: fixed; }}
-th, td {{ font-size: 1.42mm; line-height: 6px; height: 6px; text-align: center; padding: 0;
+th, td {{ font-size: 1.36mm; line-height: 7px; height: 7px; letter-spacing: -.03mm; text-align: center; padding: 0;
           font-weight: 600; color: {DARK_GREEN}; }}
 th {{ font-weight: 800; color: {GREEN}; border-bottom: .15mm solid {GOLD}; }}
 th.we, td.we {{ color: {RED}; font-weight: 800; }}
-.hol {{ background: radial-gradient(circle at 50% 52%, {RED} .79mm, transparent .83mm);
-        color: #fff !important; font-weight: 800; font-size: 1.22mm; letter-spacing: -.05mm; }}
-.legend .dot {{ display: inline-block; width: 1.3mm; height: 1.3mm; border-radius: 50%;
+.hol {{ background: radial-gradient(circle at 50% 52%, {RED} .8mm, transparent .84mm);
+        color: #fff !important; font-weight: 800; font-size: 1.2mm; letter-spacing: -.07mm; }}
+.legend .dot {{ display: inline-block; width: 1.3mm; min-width: 1.3mm; height: 1.3mm; border-radius: 50%; flex: none;
         background: {RED}; vertical-align: -.2mm; }}
 
-.legend {{ position: absolute; right: 1.6mm; bottom: .55mm; font-size: 1.15mm; color: {DARK_GREEN};
+.legend {{ position: absolute; left: 0; right: 0; text-align: center; bottom: .7mm; font-size: 1.15mm; color: {DARK_GREEN};
            font-weight: 600; }}
 .legend .w {{ color: {RED}; font-weight: 800; }}
 </style></head>
@@ -172,18 +173,19 @@ th.we, td.we {{ color: {RED}; font-weight: 800; }}
   <div class="head">
     <svg class="holly hl"><use href="#holly"/></svg>
     <svg class="holly hr"><use href="#holly"/></svg>
-    <svg class="hf" style="left:12mm;top:1mm;width:1.8mm;height:1.8mm"><use href="#flake"/></svg>
-    <svg class="hf" style="left:16mm;top:4.2mm;width:1.3mm;height:1.3mm"><use href="#flake"/></svg>
-    <svg class="hf" style="right:12.5mm;top:4mm;width:1.8mm;height:1.8mm"><use href="#flake"/></svg>
-    <svg class="hf" style="right:16.5mm;top:1mm;width:1.3mm;height:1.3mm"><use href="#flake"/></svg>
-    <span class="wish">Весела Коледа</span>
-    <svg class="tree" style="margin-left:1.2mm"><use href="#tree"/></svg>
-    <span class="year">{YEAR}</span>
-    <svg class="tree" style="margin-right:1.2mm"><use href="#tree"/></svg>
-    <span class="wish">Честита Нова година</span>
+    <svg class="hf" style="left:3mm;top:7.5mm;width:1.6mm;height:1.6mm"><use href="#flake"/></svg>
+    <svg class="hf" style="left:6.5mm;top:9.6mm;width:1.1mm;height:1.1mm"><use href="#flake"/></svg>
+    <svg class="hf" style="right:3mm;top:7.5mm;width:1.6mm;height:1.6mm"><use href="#flake"/></svg>
+    <svg class="hf" style="right:6.5mm;top:9.6mm;width:1.1mm;height:1.1mm"><use href="#flake"/></svg>
+    <div class="row">
+      <svg class="tree"><use href="#tree"/></svg>
+      <span class="year">{YEAR}</span>
+      <svg class="tree"><use href="#tree"/></svg>
+    </div>
+    <span class="wish">Весела Коледа и Честита Нова година</span>
   </div>
   <div class="grid">{''.join(month_html(m) for m in range(1, 13))}</div>
-  <div class="legend"><span class="dot"></span> празник &nbsp;<span class="w">С Н</span> почивни дни</div>
+  <div class="legend"><span class="w">●</span> празник &nbsp;<span class="w">С Н</span> почивни дни</div>
 </div></div>
 </body></html>
 """
