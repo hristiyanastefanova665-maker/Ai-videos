@@ -1,13 +1,12 @@
-"""Генерира календар 2027 в размер на визитка (85 x 55 mm, хоризонтален).
+"""Коледен календар 2027 в размер на визитка (85 x 55 mm, хоризонтален).
 
-Изход: calendar-2027.html, calendar-2027.pdf (2 страници: лице и гръб),
-       front.png, back.png
+Изход: calendar-2027.html, calendar-2027.pdf, calendar-2027.png (~600 dpi)
 """
 import calendar
 import pathlib
-from datetime import date
-
+import random
 import subprocess
+from datetime import date
 
 YEAR = 2027
 OUT = pathlib.Path(__file__).parent
@@ -24,14 +23,15 @@ HOLIDAYS = {
     date(2027, 12, 24), date(2027, 12, 25), date(2027, 12, 26),
 }
 
-RED = "#C8102E"
-GREEN = "#0B5D3B"
-DARK_GREEN = "#06402A"
+RED = "#B3122B"
+GREEN = "#0E5A3A"
+DARK_GREEN = "#0A3D27"
+GOLD = "#D4A63A"
+CREAM = "#FFFBF2"
 
 
 def month_html(m: int) -> str:
-    cal = calendar.Calendar(firstweekday=0)
-    weeks = cal.monthdatescalendar(YEAR, m)
+    weeks = calendar.Calendar(firstweekday=0).monthdatescalendar(YEAR, m)
     while len(weeks) < 6:
         weeks.append([None] * 7)
     rows = []
@@ -40,85 +40,154 @@ def month_html(m: int) -> str:
         for i, d in enumerate(week):
             if d is None or d.month != m:
                 cells.append("<td></td>")
-                continue
-            cls = "hol" if (i >= 5 or d in HOLIDAYS) else ""
-            cells.append(f'<td class="{cls}">{d.day}</td>')
+            elif d in HOLIDAYS:
+                cells.append(f'<td class="hol">{d.day}</td>')
+            elif i >= 5:
+                cells.append(f'<td class="we">{d.day}</td>')
+            else:
+                cells.append(f"<td>{d.day}</td>")
         rows.append("<tr>" + "".join(cells) + "</tr>")
-    head = "".join(
-        f'<th class="{"we" if i >= 5 else ""}">{w}</th>' for i, w in enumerate(WEEKDAYS)
-    )
-    return (
-        f'<div class="month"><div class="mname">{MONTHS[m - 1]}</div>'
-        f"<table><tr>{head}</tr>{''.join(rows)}</table></div>"
-    )
+    head = "".join(f'<th class="{"we" if i >= 5 else ""}">{w}</th>'
+                   for i, w in enumerate(WEEKDAYS))
+    return (f'<div class="month"><div class="mname">{MONTHS[m - 1]}</div>'
+            f"<table><tr>{head}</tr>{''.join(rows)}</table></div>")
+
+
+# --- графични елементи (SVG) ---
+SYMBOLS = f"""
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <symbol id="leaf" viewBox="-1 -7 22 14">
+   <path d="M0 0 Q2 -4 4.5 -3 Q5.5 -6.5 8.5 -4.5 Q10.5 -7 13 -4.5 Q15.5 -6 16.5 -3 Q19 -2.5 20.5 0
+            Q19 2.5 16.5 3 Q15.5 6 13 4.5 Q10.5 7 8.5 4.5 Q5.5 6.5 4.5 3 Q2 4 0 0Z" fill="#2E8B57"/>
+   <path d="M1 0 L19 0" stroke="#9ED3AE" stroke-width=".8" fill="none"/>
+  </symbol>
+  <symbol id="holly" viewBox="0 0 44 30">
+   <use href="#leaf" x="1" y="9" width="22" height="14" transform="rotate(-18 12 16)"/>
+   <use href="#leaf" x="21" y="9" width="22" height="14" transform="rotate(200 32 16)"/>
+   <circle cx="20" cy="18" r="3.4" fill="{RED}"/><circle cx="25.5" cy="19.5" r="3.4" fill="{RED}"/>
+   <circle cx="22.5" cy="14" r="3.4" fill="{RED}"/>
+   <circle cx="19" cy="17" r="1" fill="#fff" opacity=".7"/><circle cx="24.5" cy="18.5" r="1" fill="#fff" opacity=".7"/>
+   <circle cx="21.5" cy="13" r="1" fill="#fff" opacity=".7"/>
+  </symbol>
+  <symbol id="flake" viewBox="-12 -12 24 24">
+   <g stroke="currentColor" stroke-width="1.3" stroke-linecap="round" fill="none">
+    <g id="arm"><path d="M0 0V-10M0 -6.5L-3 -9M0 -6.5L3 -9M0 -3.5L-2 -5.2M0 -3.5L2 -5.2"/></g>
+    <use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/>
+    <use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/>
+    <use href="#arm" transform="rotate(300)"/>
+   </g>
+  </symbol>
+  <symbol id="tree" viewBox="0 0 20 26">
+   <path d="M10 2 L16 10 H13 L18 17 H14 L19.5 23 H0.5 L6 17 H2 L7 10 H4Z" fill="#fff"/>
+   <rect x="8.5" y="23" width="3" height="3" fill="#fff"/>
+   <circle cx="10" cy="2.5" r="2.2" fill="{GOLD}"/>
+   <circle cx="8" cy="12" r="1" fill="{RED}"/><circle cx="12.5" cy="17.5" r="1" fill="{RED}"/>
+   <circle cx="7" cy="20" r="1" fill="{GOLD}"/><circle cx="11" cy="8.5" r=".9" fill="{GOLD}"/>
+  </symbol>
+  <symbol id="bauble" viewBox="0 0 12 22">
+   <line x1="6" y1="0" x2="6" y2="9" stroke="{GOLD}" stroke-width=".7"/>
+   <rect x="4.3" y="8.3" width="3.4" height="2.2" rx=".5" fill="{GOLD}"/>
+   <circle cx="6" cy="15.5" r="5.6" fill="currentColor"/>
+   <path d="M1 14.5 Q6 17.5 11 14.5" stroke="{GOLD}" stroke-width=".7" fill="none"/>
+   <circle cx="4" cy="13.5" r="1.3" fill="#fff" opacity=".55"/>
+  </symbol>
+ </defs>
+</svg>"""
+
+
+def flakes() -> str:
+    """Фини снежинки на фона (фиксиран seed – винаги еднакво разположение)."""
+    rnd = random.Random(27)
+    out = []
+    for _ in range(34):
+        x, y = rnd.uniform(2, 80), rnd.uniform(9, 50)
+        s = rnd.uniform(1.6, 3.4)
+        out.append(f'<svg class="bgflake" style="left:{x:.1f}mm;top:{y:.1f}mm;'
+                   f'width:{s:.1f}mm;height:{s:.1f}mm"><use href="#flake"/></svg>')
+    return "".join(out)
 
 
 HTML = f"""<!DOCTYPE html>
-<html lang="bg"><head><meta charset="utf-8"><title>Календар {YEAR}</title>
+<html lang="bg"><head><meta charset="utf-8"><title>Коледен календар {YEAR}</title>
 <style>
+@font-face {{ font-family: "Lobster"; src: url("fonts/Lobster.ttf"); }}
+@font-face {{ font-family: "Marck"; src: url("fonts/MarckScript.ttf"); }}
+@font-face {{ font-family: "Nunito"; src: url("fonts/Nunito-600.ttf"); font-weight: 600; }}
+@font-face {{ font-family: "Nunito"; src: url("fonts/Nunito-800.ttf"); font-weight: 800; }}
 @page {{ size: 85mm 55mm; margin: 0; }}
 * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-html, body {{ font-family: "DejaVu Sans", Arial, sans-serif; }}
-.card {{ width: 85mm; height: 55mm; overflow: hidden; position: relative;
-         page-break-after: always; break-after: page; }}
+body {{ font-family: "Nunito", sans-serif; }}
 
-/* ---------- ЛИЦЕ ---------- */
-.front {{ background: {GREEN}; color: #fff; }}
-.front .band {{ position: absolute; left: 0; right: 0; top: 36mm; height: 9mm;
-                background: {RED}; }}
-.front .band2 {{ position: absolute; left: 0; right: 0; top: 45mm; height: .8mm;
-                 background: #fff; }}
-.front .year {{ position: absolute; left: 0; right: 0; top: 9mm; text-align: center;
-                font-size: 25mm; line-height: 1; font-weight: 800; letter-spacing: .5mm;
-                font-family: "DejaVu Sans", Arial, sans-serif; }}
-.front .year span {{ color: {RED}; }}
-.front .label {{ position: absolute; left: 0; right: 0; top: 37.6mm; text-align: center;
-                 font-size: 3.6mm; letter-spacing: 1.6mm; font-weight: 700;
-                 text-transform: uppercase; }}
-.front .dots {{ position: absolute; left: 0; right: 0; bottom: 2.6mm; text-align: center;
-                font-size: 2.2mm; letter-spacing: 1.2mm; color: #fff; opacity: .85; }}
-.front .corner {{ position: absolute; width: 6mm; height: 6mm; border: .5mm solid #fff; }}
-.front .tl {{ left: 2.5mm; top: 2.5mm; border-right: none; border-bottom: none; }}
-.front .tr {{ right: 2.5mm; top: 2.5mm; border-left: none; border-bottom: none; }}
+.card {{ width: 85mm; height: 55mm; position: relative; overflow: hidden;
+         /* рамка като захарен бастун */
+         background: repeating-linear-gradient(45deg, {RED} 0 1.1mm, #fff 1.1mm 2.2mm,
+                                               {GREEN} 2.2mm 3.3mm, #fff 3.3mm 4.4mm); }}
+.inner {{ position: absolute; inset: 1.1mm; background: {CREAM}; border-radius: 1.2mm;
+          box-shadow: inset 0 0 0 .25mm {GOLD}; overflow: hidden;
+          padding: 0 1.6mm 1mm; display: flex; flex-direction: column; }}
+.bgflake {{ position: absolute; color: {GREEN}; opacity: .09; }}
 
-/* ---------- ГРЪБ ---------- */
-.back {{ background: #fff; padding: 1.6mm 2mm 1.4mm; display: flex; flex-direction: column; }}
-.back .top {{ display: flex; justify-content: space-between; align-items: center;
-              background: {GREEN}; color: #fff; border-bottom: .5mm solid {RED};
-              padding: .35mm 1.6mm; margin-bottom: .8mm; border-radius: .6mm; }}
-.back .top b {{ font-size: 2.6mm; letter-spacing: .5mm; }}
-.back .top span {{ font-size: 1.5mm; }}
-.back .top i {{ font-style: normal; color: #FFB3BE; }}
-.grid {{ flex: 1; display: grid; grid-template-columns: repeat(4, 1fr);
-         grid-template-rows: repeat(3, 1fr); column-gap: 1.3mm; row-gap: .5mm; }}
+/* ---------- заглавна лента ---------- */
+.head {{ position: relative; flex: none; height: 7.2mm; margin: 0 -1.6mm .5mm;
+         background: linear-gradient(180deg, #13704A, {DARK_GREEN});
+         border-bottom: .45mm solid {RED}; box-shadow: 0 .25mm 0 {GOLD};
+         display: flex; align-items: center; justify-content: center; color: #fff; }}
+.head .year {{ font-family: "Lobster"; font-size: 5.4mm; line-height: 1; color: #fff;
+               text-shadow: 0 .2mm 0 rgba(0,0,0,.35); margin: 0 1.3mm; }}
+.head .wish {{ font-family: "Marck"; font-size: 2.55mm; color: #FBE7B0; line-height: 1; }}
+.head .holly {{ position: absolute; top: .3mm; width: 9.5mm; height: 6.5mm; }}
+.head .hl {{ left: .6mm; }}
+.head .hr {{ right: .6mm; transform: scaleX(-1); }}
+.head .tree {{ width: 3.6mm; height: 4.7mm; }}
+.head .hf {{ position: absolute; color: #fff; opacity: .55; }}
+.baub {{ position: absolute; top: 7.2mm; width: 1.9mm; height: 3.5mm; z-index: 2; }}
+
+/* ---------- месеци ---------- */
+.grid {{ position: relative; flex: 1; display: grid; grid-template-columns: repeat(4, 1fr);
+         grid-template-rows: repeat(3, 1fr); column-gap: 1.5mm; row-gap: .2mm; }}
 .month {{ display: flex; flex-direction: column; }}
-.mname {{ font-size: 1.75mm; font-weight: 700; color: {RED}; text-align: center;
-          text-transform: uppercase; letter-spacing: .15mm; line-height: 1.15;
-          border-bottom: .15mm solid {GREEN}; margin-bottom: .1mm; }}
+.mname {{ font-family: "Lobster"; font-size: 2.35mm; color: {RED}; text-align: center;
+          line-height: 1.05; }}
+.mname::before, .mname::after {{ content: "❄"; font-family: "DejaVu Sans";
+          color: {GREEN}; font-size: 1.2mm; vertical-align: .3mm; margin: 0 .6mm; opacity: .75; }}
 table {{ width: 100%; border-collapse: collapse; table-layout: fixed; }}
-th, td {{ font-size: 1.45mm; line-height: 1.6mm; text-align: center; padding: 0; }}
-th {{ color: {DARK_GREEN}; font-weight: 700; }}
-th.we {{ color: {RED}; }}
-td {{ color: {DARK_GREEN}; }}
-td.hol {{ color: {RED}; font-weight: 700; }}
+th, td {{ font-size: 1.42mm; line-height: 6px; height: 6px; text-align: center; padding: 0;
+          font-weight: 600; color: {DARK_GREEN}; }}
+th {{ font-weight: 800; color: {GREEN}; border-bottom: .15mm solid {GOLD}; }}
+th.we, td.we {{ color: {RED}; font-weight: 800; }}
+.hol {{ background: radial-gradient(circle at 50% 52%, {RED} .79mm, transparent .83mm);
+        color: #fff !important; font-weight: 800; font-size: 1.22mm; letter-spacing: -.05mm; }}
+.legend .dot {{ display: inline-block; width: 1.3mm; height: 1.3mm; border-radius: 50%;
+        background: {RED}; vertical-align: -.2mm; }}
+
+.legend {{ position: absolute; right: 1.6mm; bottom: .55mm; font-size: 1.15mm; color: {DARK_GREEN};
+           font-weight: 600; }}
+.legend .w {{ color: {RED}; font-weight: 800; }}
 </style></head>
 <body>
-<div class="card front">
-  <div class="corner tl"></div><div class="corner tr"></div>
-  <div class="year">20<span>27</span></div>
-  <div class="band"></div><div class="band2"></div>
-  <div class="label">Календар</div>
-  <div class="dots">✦ ✦ ✦</div>
-</div>
-<div class="card back">
-  <div class="top"><b>{YEAR}</b><span><i>■</i> празници и почивни дни</span></div>
+{SYMBOLS}
+<div class="card"><div class="inner">
+  {flakes()}
+  <div class="head">
+    <svg class="holly hl"><use href="#holly"/></svg>
+    <svg class="holly hr"><use href="#holly"/></svg>
+    <svg class="hf" style="left:12mm;top:1mm;width:1.8mm;height:1.8mm"><use href="#flake"/></svg>
+    <svg class="hf" style="left:16mm;top:4.2mm;width:1.3mm;height:1.3mm"><use href="#flake"/></svg>
+    <svg class="hf" style="right:12.5mm;top:4mm;width:1.8mm;height:1.8mm"><use href="#flake"/></svg>
+    <svg class="hf" style="right:16.5mm;top:1mm;width:1.3mm;height:1.3mm"><use href="#flake"/></svg>
+    <span class="wish">Весела Коледа</span>
+    <svg class="tree" style="margin-left:1.2mm"><use href="#tree"/></svg>
+    <span class="year">{YEAR}</span>
+    <svg class="tree" style="margin-right:1.2mm"><use href="#tree"/></svg>
+    <span class="wish">Честита Нова година</span>
+  </div>
   <div class="grid">{''.join(month_html(m) for m in range(1, 13))}</div>
-</div>
+  <div class="legend"><span class="dot"></span> празник &nbsp;<span class="w">С Н</span> почивни дни</div>
+</div></div>
 </body></html>
 """
 
-html_path = OUT / "calendar-2027.html"
-html_path.write_text(HTML, encoding="utf-8")
-
+(OUT / "calendar-2027.html").write_text(HTML, encoding="utf-8")
 subprocess.run(["node", str(OUT / "render.js")], check=True)
 print("ok")
