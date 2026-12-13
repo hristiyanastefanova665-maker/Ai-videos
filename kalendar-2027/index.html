@@ -9,7 +9,9 @@
 html, body { width: 297mm; height: 420mm; }
 body { background: #FBF5EA; position: relative; overflow: hidden; font-family: 'Cormorant Garamond', serif; color: #3A2A22; font-variant-numeric: lining-nums; }
 .abs { position: absolute; }
-.photo { left: 0; top: 0; width: 297mm; height: 190mm; object-fit: cover; }
+.photo { left: 10mm; top: 22mm; width: 277mm; height: 176mm; object-fit: cover; object-position: 50% 0; border-radius: 3mm 3mm 0 0; }
+.hole { left: 142.5mm; top: 8mm; width: 12mm; height: 12mm; border-radius: 50%; border: 0.4mm dashed #C9A24B; }
+.hole::after { content: ''; position: absolute; left: 3.6mm; top: 3.6mm; width: 4mm; height: 4mm; border-radius: 50%; background: #E9DCC3; }
 .wave { left: 0; top: 170mm; width: 297mm; height: 32mm; }
 .frame { left: 6mm; top: 6mm; width: 285mm; height: 408mm; border: 0.6mm solid #C9A24B; border-radius: 3mm; }
 .frame2 { left: 8mm; top: 8mm; width: 281mm; height: 404mm; border: 0.25mm solid #C9A24B; border-radius: 2mm; }
@@ -36,6 +38,7 @@ td.hol span { display: inline-block; width: 7mm; height: 7mm; line-height: 7mm; 
 </head>
 <body>
 <img class="abs photo" src="photo.png">
+<div class="abs hole"></div>
 
 <!-- вълнообразен ръб под снимката -->
 <svg class="abs wave" viewBox="0 0 297 32" preserveAspectRatio="none">
