@@ -9,28 +9,28 @@
 html, body { width: 297mm; height: 420mm; }
 body { background: #FBF5EA; position: relative; overflow: hidden; font-family: 'Cormorant Garamond', serif; color: #3A2A22; font-variant-numeric: lining-nums; }
 .abs { position: absolute; }
-.photo { left: 0; top: 0; width: 297mm; height: 198mm; object-fit: cover; }
-.wave { left: 0; top: 178mm; width: 297mm; height: 32mm; }
+.photo { left: 0; top: 0; width: 297mm; height: 190mm; object-fit: cover; }
+.wave { left: 0; top: 170mm; width: 297mm; height: 32mm; }
 .frame { left: 6mm; top: 6mm; width: 285mm; height: 408mm; border: 0.6mm solid #C9A24B; border-radius: 3mm; }
 .frame2 { left: 8mm; top: 8mm; width: 281mm; height: 404mm; border: 0.25mm solid #C9A24B; border-radius: 2mm; }
 
 /* година – цифри една под друга */
-.year { left: 14mm; top: 212mm; width: 46mm; height: 192mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
+.year { left: 14mm; top: 204mm; width: 46mm; height: 200mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
 .digit { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 128pt; line-height: 1; color: #9E1B22; height: 44mm; display:flex; align-items:center; }
 .digit.g { color: #B8892F; font-style: italic; font-weight: 700; }
-.vline { left: 64mm; top: 214mm; width: 0; height: 188mm; border-left: 0.4mm solid #C9A24B; }
+.vline { left: 64mm; top: 206mm; width: 0; height: 196mm; border-left: 0.4mm solid #C9A24B; }
 
-.months { left: 69mm; top: 210mm; width: 216mm; height: 186mm; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 4mm; row-gap: 3mm; }
+.months { left: 68mm; top: 199mm; width: 218mm; height: 202mm; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 3.5mm; row-gap: 1.5mm; }
 .m { text-align: center; }
-.mname { font-family: 'Great Vibes', cursive; font-size: 25pt; color: #9E1B22; line-height: 1.05; }
-.orn { display: block; margin: 0 auto 1.2mm; width: 26mm; height: 3mm; }
+.mname { font-family: 'Great Vibes', cursive; font-size: 34pt; color: #9E1B22; line-height: 1; }
+.orn { display: block; margin: 0 auto 1mm; width: 30mm; height: 3mm; }
 table { width: 100%; border-collapse: collapse; table-layout: fixed; }
-th { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 8.5pt; color: #B8892F; padding-bottom: 0.8mm; }
-td { font-size: 11pt; font-weight: 500; height: 6.4mm; text-align: center; color: #3A2A22; font-variant-numeric: lining-nums; }
+th { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 12pt; color: #B8892F; padding-bottom: 0.6mm; }
+td { font-size: 15pt; font-weight: 700; height: 7.3mm; text-align: center; color: #2A1C16; font-variant-numeric: lining-nums; }
 td.sun, th.sun { color: #9E1B22; }
 td.sat { color: #7A5C4A; }
-td.hol span { display: inline-block; width: 5.6mm; height: 5.6mm; line-height: 5.6mm; border-radius: 50%; background: #9E1B22; color: #FFF7E8; font-weight: 700; }
-.legend { left: 69mm; top: 398mm; width: 216mm; text-align: center; font-size: 9.5pt; color: #7A5C4A; letter-spacing: 0.3mm; }
+td.hol span { display: inline-block; width: 7mm; height: 7mm; line-height: 7mm; border-radius: 50%; background: #9E1B22; color: #FFF7E8; font-weight: 700; }
+.legend { left: 68mm; top: 403.5mm; width: 218mm; text-align: center; font-size: 11pt; color: #7A5C4A; letter-spacing: 0.3mm; }
 .legend b { display:inline-block; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: #9E1B22; vertical-align: -0.4mm; margin-right: 1.5mm; }
 </style>
 </head>
@@ -66,19 +66,19 @@ td.hol span { display: inline-block; width: 5.6mm; height: 5.6mm; line-height: 5
   </g>
   <!-- звезди между цифрите -->
   <g fill="#C9A24B">
-    <use href="#star" transform="translate(37,258)"/>
-    <use href="#star" transform="translate(37,306)"/>
-    <use href="#star" transform="translate(37,354)"/>
+    <use href="#star" transform="translate(37,252)"/>
+    <use href="#star" transform="translate(37,304)"/>
+    <use href="#star" transform="translate(37,356)"/>
   </g>
   <!-- падащи снежинки в празните полета -->
   <g stroke="#D9C08A" stroke-width="0.55" opacity="0.9">
-    <use href="#flake" transform="translate(286,214) scale(0.4)"/>
-    <use href="#flake" transform="translate(16,404) scale(0.45)"/>
-    <use href="#flake" transform="translate(58,404) scale(0.32)"/>
-    <use href="#flake" transform="translate(281,405) scale(0.38)"/>
+    <use href="#flake" transform="translate(283,206) scale(0.4)"/>
+    <use href="#flake" transform="translate(18,409) scale(0.45)"/>
+    <use href="#flake" transform="translate(56,409) scale(0.32)"/>
+    <use href="#flake" transform="translate(280,409) scale(0.38)"/>
   </g>
   <!-- джоджан / бодлива зеленина -->
-  <use href="#holly" transform="translate(37,208) scale(0.62)"/>
+  <use href="#holly" transform="translate(37,199) scale(0.62)"/>
   <use href="#holly" transform="translate(148.5,412.5) scale(0.5)"/>
   <!-- ъглови орнаменти -->
   <g fill="#C9A24B">
