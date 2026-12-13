@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,900;1,700&family=Cormorant+Garamond:wght@500;700&display=block" rel="stylesheet">
+<style>
+@page { size: 297mm 420mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 297mm; height: 420mm; }
+body { background: #FBF5EA; position: relative; overflow: hidden; font-family: 'Cormorant Garamond', serif; color: #3A2A22; font-variant-numeric: lining-nums; }
+.abs { position: absolute; }
+.photo { left: 0; top: 0; width: 297mm; height: 198mm; object-fit: cover; }
+.wave { left: 0; top: 178mm; width: 297mm; height: 32mm; }
+.frame { left: 6mm; top: 6mm; width: 285mm; height: 408mm; border: 0.6mm solid #C9A24B; border-radius: 3mm; }
+.frame2 { left: 8mm; top: 8mm; width: 281mm; height: 404mm; border: 0.25mm solid #C9A24B; border-radius: 2mm; }
+
+/* година – цифри една под друга */
+.year { left: 14mm; top: 212mm; width: 46mm; height: 192mm; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
+.digit { font-family: 'Playfair Display', serif; font-weight: 900; font-size: 128pt; line-height: 1; color: #9E1B22; height: 44mm; display:flex; align-items:center; }
+.digit.g { color: #B8892F; font-style: italic; font-weight: 700; }
+.vline { left: 64mm; top: 214mm; width: 0; height: 188mm; border-left: 0.4mm solid #C9A24B; }
+
+.months { left: 69mm; top: 210mm; width: 216mm; height: 186mm; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(3, 1fr); column-gap: 4mm; row-gap: 3mm; }
+.m { text-align: center; }
+.mname { font-family: 'Great Vibes', cursive; font-size: 25pt; color: #9E1B22; line-height: 1.05; }
+.orn { display: block; margin: 0 auto 1.2mm; width: 26mm; height: 3mm; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+th { font-variant-numeric: lining-nums; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 8.5pt; color: #B8892F; padding-bottom: 0.8mm; }
+td { font-size: 11pt; font-weight: 500; height: 6.4mm; text-align: center; color: #3A2A22; font-variant-numeric: lining-nums; }
+td.sun, th.sun { color: #9E1B22; }
+td.sat { color: #7A5C4A; }
+td.hol span { display: inline-block; width: 5.6mm; height: 5.6mm; line-height: 5.6mm; border-radius: 50%; background: #9E1B22; color: #FFF7E8; font-weight: 700; }
+.legend { left: 69mm; top: 398mm; width: 216mm; text-align: center; font-size: 9.5pt; color: #7A5C4A; letter-spacing: 0.3mm; }
+.legend b { display:inline-block; width: 3.4mm; height: 3.4mm; border-radius: 50%; background: #9E1B22; vertical-align: -0.4mm; margin-right: 1.5mm; }
+</style>
+</head>
+<body>
+<img class="abs photo" src="photo.png">
+
+<!-- вълнообразен ръб под снимката -->
+<svg class="abs wave" viewBox="0 0 297 32" preserveAspectRatio="none">
+  <path d="M0,20 C25,8 50,8 74,18 C99,28 124,28 148.5,18 C173,8 198,8 223,18 C247,28 272,28 297,16 L297,32 L0,32 Z" fill="#FBF5EA"/>
+  <path d="M0,20 C25,8 50,8 74,18 C99,28 124,28 148.5,18 C173,8 198,8 223,18 C247,28 272,28 297,16" fill="none" stroke="#C9A24B" stroke-width="0.8"/>
+  <path d="M0,23 C25,11 50,11 74,21 C99,31 124,31 148.5,21 C173,11 198,11 223,21 C247,31 272,31 297,19" fill="none" stroke="#9E1B22" stroke-width="0.35"/>
+</svg>
+
+<div class="abs frame"></div>
+<div class="abs frame2"></div>
+
+<!-- снежинки и звездички -->
+<svg class="abs" style="left:0;top:0;width:297mm;height:420mm" viewBox="0 0 297 420">
+  <defs>
+    <g id="flake" stroke-linecap="round" fill="none">
+      <g id="arm"><line x1="0" y1="0" x2="0" y2="-10"/><line x1="0" y1="-6" x2="-2.6" y2="-8.6"/><line x1="0" y1="-6" x2="2.6" y2="-8.6"/><line x1="0" y1="-3" x2="-1.8" y2="-4.8"/><line x1="0" y1="-3" x2="1.8" y2="-4.8"/></g>
+      <use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/><use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+    </g>
+    <path id="star" d="M0,-4 L1,-1 L4,0 L1,1 L0,4 L-1,1 L-4,0 L-1,-1 Z"/>
+    <g id="holly">
+      <path d="M0,0 C4,-3 8,-2 12,-6 C11,-3 14,-2 13,1 C15,2 13,4 15,6 C11,5 8,6 4,4 C3,2 1,1 0,0 Z" fill="#2F5D3A"/>
+      <path d="M0,0 C-4,-3 -8,-2 -12,-6 C-11,-3 -14,-2 -13,1 C-15,2 -13,4 -15,6 C-11,5 -8,6 -4,4 C-3,2 -1,1 0,0 Z" fill="#3C7049"/>
+      <circle cx="0" cy="1.5" r="2" fill="#B3202A"/><circle cx="-2.6" cy="-1" r="1.8" fill="#9E1B22"/><circle cx="2.6" cy="-1" r="1.8" fill="#C42A33"/>
+    </g>
+  </defs>
+  <g stroke="#C9A24B" stroke-width="0.6">
+    <use href="#flake" transform="translate(37,402) scale(0.55)" opacity="0"/>
+  </g>
+  <!-- звезди между цифрите -->
+  <g fill="#C9A24B">
+    <use href="#star" transform="translate(37,258)"/>
+    <use href="#star" transform="translate(37,306)"/>
+    <use href="#star" transform="translate(37,354)"/>
+  </g>
+  <!-- падащи снежинки в празните полета -->
+  <g stroke="#D9C08A" stroke-width="0.55" opacity="0.9">
+    <use href="#flake" transform="translate(286,214) scale(0.4)"/>
+    <use href="#flake" transform="translate(16,404) scale(0.45)"/>
+    <use href="#flake" transform="translate(58,404) scale(0.32)"/>
+    <use href="#flake" transform="translate(281,405) scale(0.38)"/>
+  </g>
+  <!-- джоджан / бодлива зеленина -->
+  <use href="#holly" transform="translate(37,208) scale(0.62)"/>
+  <use href="#holly" transform="translate(148.5,412.5) scale(0.5)"/>
+  <!-- ъглови орнаменти -->
+  <g fill="#C9A24B">
+    <circle cx="6" cy="6" r="1.6"/><circle cx="291" cy="6" r="1.6"/><circle cx="6" cy="414" r="1.6"/><circle cx="291" cy="414" r="1.6"/>
+  </g>
+</svg>
+
+<div class="abs year">
+  <div class="digit">2</div>
+  <div class="digit g">0</div>
+  <div class="digit">2</div>
+  <div class="digit g">7</div>
+</div>
+<div class="abs vline"></div>
+
+<div class="abs months" id="months"></div>
+<div class="abs legend"><b></b>Официални празници в България</div>
+
+<script>
+const names = ['Януари','Февруари','Март','Април','Май','Юни','Юли','Август','Септември','Октомври','Ноември','Декември'];
+const days = ['П','В','С','Ч','П','С','Н'];
+// Официални празници 2027 (Православен Великден – 2 май 2027)
+const hol = {'1-1':1,'3-3':1,'4-30':1,'5-1':1,'5-2':1,'5-3':1,'5-6':1,'5-24':1,'9-6':1,'9-22':1,'12-24':1,'12-25':1,'12-26':1};
+const orn = '<svg class="orn" viewBox="0 0 26 3"><line x1="0" y1="1.5" x2="10.5" y2="1.5" stroke="#C9A24B" stroke-width="0.35"/><line x1="15.5" y1="1.5" x2="26" y2="1.5" stroke="#C9A24B" stroke-width="0.35"/><path d="M13,0 L14.4,1.5 L13,3 L11.6,1.5 Z" fill="#C9A24B"/></svg>';
+let html = '';
+for (let m = 0; m < 12; m++) {
+  const first = (new Date(2027, m, 1).getDay() + 6) % 7; // 0 = понеделник
+  const n = new Date(2027, m + 1, 0).getDate();
+  let t = '<tr>' + days.map((d,i)=>`<th class="${i==6?'sun':''}">${d}</th>`).join('') + '</tr>';
+  let cells = Array(first).fill('').concat([...Array(n)].map((_,i)=>i+1));
+  while (cells.length < 42) cells.push('');
+  for (let w = 0; w < 6; w++) {
+    t += '<tr>';
+    for (let d = 0; d < 7; d++) {
+      const v = cells[w*7+d];
+      const cls = [d==6?'sun':'', d==5?'sat':'', v && hol[(m+1)+'-'+v] ? 'hol':''].join(' ').trim();
+      t += `<td class="${cls}">${v ? (cls.includes('hol') ? '<span>'+v+'</span>' : v) : ''}</td>`;
+    }
+    t += '</tr>';
+  }
+  html += `<div class="m"><div class="mname">${names[m]}</div>${orn}<table>${t}</table></div>`;
+}
+document.getElementById('months').innerHTML = html;
+</script>
+</body>
+</html>
