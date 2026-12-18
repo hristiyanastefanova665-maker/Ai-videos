@@ -35,7 +35,7 @@ for i in range(int(DUR * FPS)):
 n = int(DUR * SR)
 ts = np.arange(n) / SR
 mix = drone(n, 39.0, 0.03)
-v = vo(VO0, VO0 + DUR - 0.3)
+v = vo(VO0, VO0 + 11.9)   # stop before scene 5 starts (70.48)
 mix[:len(v)] += v[:n]
 mix += np.convolve(rng.standard_normal(n), np.ones(80) / 80, "same") * 0.28
 for s in list(np.arange(0.1, 2.4, 0.27)) + list(np.arange(9.0, DUR - 0.5, 0.3)):
